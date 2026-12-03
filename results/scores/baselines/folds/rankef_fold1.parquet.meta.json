@@ -1,0 +1,129 @@
+{
+ "config": {
+  "data_dir": "/home/ubuntu/ICTEVAL",
+  "inputs": null,
+  "splits": "/home/ubuntu/ICTEVAL/baselines/folds/splits_fold1.json",
+  "problems_csv": null,
+  "split_report": "",
+  "allow_missing_splits": false,
+  "out": "/home/ubuntu/ICTEVAL/baselines/folds/rankef_fold1.parquet",
+  "backbone": "Salesforce/codet5p-770m",
+  "seeds": [
+   42
+  ],
+  "epochs": 5,
+  "lr": 0.0001,
+  "lam": 0.9,
+  "batch_size": 32,
+  "micro_batch": 8,
+  "weight_decay": 0.05,
+  "warmup": null,
+  "warmup_frac": 0.05,
+  "grad_clip": 1.0,
+  "eval_batch_size": 32,
+  "max_len": 1024,
+  "max_target_len": 150,
+  "truncation": "balanced",
+  "precision": "bf16",
+  "grad_ckpt": true,
+  "device": "cuda",
+  "determinism_warn_only": false,
+  "max_rows": null,
+  "save_ckpt_dir": null
+ },
+ "seeds": {
+  "42": {
+   "threshold": 0.5291686654090881,
+   "best_epoch": 3,
+   "best_step": 336,
+   "best_val_tau": 0.3635746511012134,
+   "history": [
+    {
+     "seed": 42,
+     "epoch": 1,
+     "step": 112,
+     "val_tau": 0.344170017721127,
+     "train_loss": 0.4166462809911796,
+     "train_cls": 0.9748191383800336,
+     "train_gen": 0.35462707842608715
+    },
+    {
+     "seed": 42,
+     "epoch": 2,
+     "step": 224,
+     "val_tau": 0.3612146281225542,
+     "train_loss": 0.16767816657998733,
+     "train_cls": 0.9106810833327472,
+     "train_gen": 0.08512228809247192
+    },
+    {
+     "seed": 42,
+     "epoch": 3,
+     "step": 336,
+     "val_tau": 0.3635746511012134,
+     "train_loss": 0.14229882926779933,
+     "train_cls": 0.8154945307012115,
+     "train_gen": 0.06749930699671884
+    },
+    {
+     "seed": 42,
+     "epoch": 4,
+     "step": 448,
+     "val_tau": 0.3428588938440941,
+     "train_loss": 0.11731731378157358,
+     "train_cls": 0.69953865863915,
+     "train_gen": 0.05262605298360411
+    },
+    {
+     "seed": 42,
+     "epoch": 5,
+     "step": 560,
+     "val_tau": 0.3279120816459195,
+     "train_loss": 0.09711760408494488,
+     "train_cls": 0.5800710073672235,
+     "train_gen": 0.04345611521421233
+    }
+   ],
+   "eval_tau": {
+    "BigCodeBench/test": 0.24212517797527192,
+    "HumanEvalPlus/test": 0.30846794664627686,
+    "LiveCodeBench/heldout": 0.17938132261341852,
+    "MBPP/test": 0.3375803324499705
+   },
+   "peak_gpu_gib": 20.290886878967285
+  }
+ },
+ "inputs": [
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_Qwen_v3fresh.parquet"
+ ],
+ "runtime_s": 6484.897722244263,
+ "log": [
+  "[data] 6843 rows; heldout=1833, test=1005, train=3606, val=399",
+  "[inputs] built 6843/6843; truncated 471; cls tokens mean 460 p50 407 p95 1024 max 1024",
+  "[feedback] train classes {'Correct': 1747, 'Execution Error': 543, 'Intent Error': 1316}; targets truncated at 150: 0",
+  "[feedback example class 0] 'This code is correct.\\nResult:\\nCorrect(0)'",
+  "[feedback example class 0] 'This code is correct.\\nResult:\\nCorrect(0)'",
+  "[feedback example class 1] 'There is an error in the code at line 9:    converted = [int(x) for x in T1]\\nError_Message:\\nTypeError raised on 1 of 1 exposed inputs\\nError_TYPE:\\nTypeError\\nResult:\\nExecution Error(1)'",
+  "[feedback example class 1] 'There is an error in the code at line 9:        data = np.loadtxt(data_url)\\nError_Message:\\nValueError raised on 1 of 1 exposed inputs\\nError_TYPE:\\nValueError\\nResult:\\nExecution Error(1)'",
+  "[feedback example class 2] 'This code is wrong.\\nError_Message:\\nGot (Axes)=<object>\\nError_TYPE:\\nOutputMismatch\\nResult:\\nIntent Error(2)'",
+  "[feedback example class 2] 'This code is wrong.\\nError_Message:\\nGot (NoneType)=None\\nError_TYPE:\\nOutputMismatch\\nResult:\\nIntent Error(2)'",
+  "[seed 42] train rows=3606 (classes [1747, 543, 1316]) val rows=399 batch=32 steps/epoch=112 total=560 warmup=28",
+  "[seed 42] epoch 1 step 112 loss 0.4166 (cls 0.9748 gen 0.3546) val_tau 0.3442",
+  "[seed 42] epoch 2 step 224 loss 0.1677 (cls 0.9107 gen 0.0851) val_tau 0.3612",
+  "[seed 42] epoch 3 step 336 loss 0.1423 (cls 0.8155 gen 0.0675) val_tau 0.3636",
+  "[seed 42] epoch 4 step 448 loss 0.1173 (cls 0.6995 gen 0.0526) val_tau 0.3429",
+  "[seed 42] epoch 5 step 560 loss 0.0971 (cls 0.5801 gen 0.0435) val_tau 0.3279",
+  "[seed 42] best epoch 3 val_tau 0.3636 thr 0.5292 peak GPU 20.3 GiB eval tau {'BigCodeBench/test': 0.24212517797527192, 'HumanEvalPlus/test': 0.30846794664627686, 'LiveCodeBench/heldout': 0.17938132261341852, 'MBPP/test': 0.3375803324499705}"
+ ]
+}

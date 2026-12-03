@@ -1,0 +1,60 @@
+rq2.py FULL B=10000 workers=8 started 2026-11-23 09:04:05 UTC
+[OOF] ICT-Eval: seeds [42, 43, 44]
+[OOF] No-trace: seeds [42, 43, 44]
+[OOF] All-tests: seeds [42, 43, 44]
+[OOF] SEED SET used for all learned variants (all families): [42, 43, 44]
+[OOF] fold assignments identical across [('All-tests', 42), ('All-tests', 43), ('All-tests', 44), ('ICT-Eval', 42), ('ICT-Eval', 43), ('ICT-Eval', 44), ('No-trace', 42), ('No-trace', 43), ('No-trace', 44)]
+[OOF] Vanilla (R1-Distill-32B) [base]: abstentions=11
+[OOF] Vanilla (R1-Distill-32B) [inputs]: abstentions=9
+[OOF] Vanilla (R1-Distill-32B) [trace]: abstentions=16
+[OOF] CodeJudge (R1-Distill-32B) [base]: abstentions=118
+[OOF] CodeJudge (R1-Distill-32B) [inputs]: abstentions=145
+[OOF] CodeJudge (R1-Distill-32B) [trace]: abstentions=109
+[OOF] ICE-Score (R1-Distill-32B) [base]: abstentions=9
+[OOF] ICE-Score (R1-Distill-32B) [inputs]: abstentions=18
+[OOF] ICE-Score (R1-Distill-32B) [trace]: abstentions=35
+[OOF] Vanilla (Qwen2.5-Coder-7B) [base]: abstentions=0
+[OOF] Vanilla (Qwen2.5-Coder-7B) [inputs]: abstentions=0
+[OOF] Vanilla (Qwen2.5-Coder-7B) [trace]: abstentions=0
+[OOF] CodeJudge (Qwen2.5-Coder-7B) [base]: abstentions=0
+[OOF] CodeJudge (Qwen2.5-Coder-7B) [inputs]: abstentions=0
+[OOF] CodeJudge (Qwen2.5-Coder-7B) [trace]: abstentions=0
+[OOF] ICE-Score (Qwen2.5-Coder-7B) [base]: abstentions=3
+[OOF] ICE-Score (Qwen2.5-Coder-7B) [inputs]: abstentions=23
+[OOF] ICE-Score (Qwen2.5-Coder-7B) [trace]: abstentions=3
+[OOF] Vanilla (Llama-3-8B) [base]: abstentions=0
+[OOF] Vanilla (Llama-3-8B) [inputs]: abstentions=0
+[OOF] Vanilla (Llama-3-8B) [trace]: abstentions=0
+[OOF] CodeJudge (Llama-3-8B) [base]: abstentions=4
+[OOF] CodeJudge (Llama-3-8B) [inputs]: abstentions=0
+[OOF] CodeJudge (Llama-3-8B) [trace]: abstentions=0
+[OOF] ICE-Score (Llama-3-8B) [base]: abstentions=17
+[OOF] ICE-Score (Llama-3-8B) [inputs]: abstentions=90
+[OOF] ICE-Score (Llama-3-8B) [trace]: abstentions=523
+[OOF] GATE CHECK OK: no crashed row outranks or ties a non-crashing row (all gated scores, all seeds)
+[OOF] bootstrap B=10000, V=52 score vectors: 290s
+[OOF] SANITY ICT-Eval auc_w pooled seed=42: 0.6932 (expected 0.693) OK
+[OOF] SANITY ICT-Eval tau HumanEvalPlus seed=42: 0.1208 (expected 0.121) OK
+[OOF] SANITY ICT-Eval tau MBPP seed=42: 0.2698 (expected 0.270) OK
+[OOF] SANITY ICT-Eval tau BigCodeBench seed=42: 0.2918 (expected 0.292) OK
+[OOF] SANITY Crash detector tau HumanEvalPlus seed=None: 0.3388 (expected 0.339) OK
+[OOF] SANITY Crash detector tau MBPP seed=None: 0.4619 (expected 0.462) OK
+[OOF] SANITY Crash detector tau BigCodeBench seed=None: 0.4189 (expected 0.419) OK
+[OOF] SANITY Crash detector auc_w pooled seed=None: 0.6679 (expected 0.668) OK
+[OOF] SANITY Vanilla (R1-Distill-32B) [base] auc_w pooled seed=None: 0.6622 (expected 0.662) OK
+[OOF] SANITY Crash detector somers HumanEvalPlus seed=None: 0.1951 (expected 0.195) OK
+[OOF] SANITY Crash detector somers MBPP seed=None: 0.3417 (expected 0.342) OK
+[OOF] SANITY Crash detector somers BigCodeBench seed=None: 0.3787 (expected 0.379) OK
+[OOF] SANITY ICT-Eval somers HumanEvalPlus seed=42: 0.1532 (expected 0.153) OK
+[OOF] SANITY ICT-Eval somers MBPP seed=42: 0.3270 (expected 0.327) OK
+[OOF] SANITY ICT-Eval somers BigCodeBench seed=42: 0.3459 (expected 0.346) OK
+[OOF] SANITY rows=5010 problems=1670 OK
+[TEST] ICT-Eval: seeds [42, 43, 44]
+[TEST] No-trace: seeds [42, 43, 44]
+[TEST] All-tests: seeds [42, 43, 44]
+[TEST] SEED SET used for all learned variants (all families): [42, 43, 44]
+[TEST] GATE CHECK OK: no crashed row outranks or ties a non-crashing row (all gated scores, all seeds)
+[TEST] bootstrap B=10000, V=52 score vectors: 182s
+[TEST] SANITY rows=507 problems=169 OK
+[TEST] CI not estimable: 38 tests: gated ICT-Eval - Crash detector/tau/HumanEvalPlus; gated No-trace - Crash detector/tau/HumanEvalPlus; Vanilla (Qwen2.5-Coder-7B) [trace] - Vanilla (Qwen2.5-Coder-7B) [base]/tau/HumanEvalPlus; Vanilla (Qwen2.5-Coder-7B) [trace] - Vanilla (Qwen2.5-Coder-7B) [base]/tau/MBPP; Vanilla (Qwen2.5-Coder-7B) [trace] - Vanilla (Qwen2.5-Coder-7B) [base]/tau_sil/HumanEvalPlus; Vanilla (Qwen2.5-Coder-7B) [trace] - Vanilla (Qwen2.5-Coder-7B) [base]/tau_sil/MBPP; Vanilla (Qwen2.5-Coder-7B) [inputs] - Vanilla (Qwen2.5-Coder-7B) [base]/tau/HumanEvalPlus; Vanilla (Qwen2.5-Coder-7B) [inputs] - Vanilla (Qwen2.5-Coder-7B) [base]/tau/MBPP; Vanilla (Qwen2.5-Coder-7B) [inputs] - Vanilla (Qwen2.5-Coder-7B) [base]/tau_sil/HumanEvalPlus; Vanilla (Qwen2.5-Coder-7B) [inputs] - Vanilla (Qwen2.5-Coder-7B) [base]/tau_sil/MBPP
+finished 2026-11-23 09:12:06 UTC; 1680 tests

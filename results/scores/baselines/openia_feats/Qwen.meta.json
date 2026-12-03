@@ -1,0 +1,67 @@
+{
+ "config": {
+  "gen": "Qwen",
+  "model_id": "Qwen/Qwen2.5-Coder-7B-Instruct",
+  "rows": "b2f8edcbde2ed0fb438cfdf0f5150211dec2c0ddd87ae0766f10b3de69ad4732",
+  "n_rows": 2281,
+  "r1_think": "empty",
+  "dtype": "bf16",
+  "tokens": [
+   "last",
+   "last_code",
+   "first",
+   "first_code"
+  ],
+  "rel_layers": [
+   0.03125,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0
+  ],
+  "prompt_max_tokens": 4096
+ },
+ "layers_hidden_states_index": [
+  1,
+  14,
+  18,
+  21,
+  24,
+  28
+ ],
+ "shape": [
+  2281,
+  4,
+  6,
+  3584
+ ],
+ "dtype": "float16",
+ "axes": [
+  "row",
+  "token",
+  "layer",
+  "hidden"
+ ],
+ "token_names": [
+  "last",
+  "last_code",
+  "first",
+  "first_code"
+ ],
+ "n_errors": 0,
+ "prompt_source": {
+  "problems_csv": 2281
+ },
+ "code_source": {
+  "generation_cache": 2281
+ },
+ "n_prompt_truncated": 0,
+ "n_over_context": 0,
+ "inputs": [
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_Qwen_v3fresh.parquet"
+ ]
+}

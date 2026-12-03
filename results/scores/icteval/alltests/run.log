@@ -1,0 +1,278 @@
+2026-11-20 21:00:28 variant=alltests: built + tokenised 6843 rows in 31s; trace-group tokens median=333 max=512
+2026-11-20 21:00:30   seed 42: training 4005 rows x <= 30 ep, pos_w=1.046
+2026-11-20 21:03:44     Ep01 loss=76.94 val_tau=0.4033 (194s)
+2026-11-20 21:06:59     Ep02 loss=65.42 val_tau=0.3510 (390s)
+2026-11-20 21:10:14     Ep03 loss=53.93 val_tau=0.3806 (584s)
+2026-11-20 21:13:29     Ep04 loss=42.03 val_tau=0.3427 (779s)
+2026-11-20 21:16:43     Ep05 loss=33.44 val_tau=0.3559 (973s)
+2026-11-20 21:19:58     Ep06 loss=25.73 val_tau=0.3156 (1169s)
+2026-11-20 21:19:58     early stop at Ep06
+2026-11-20 21:21:47 seed 42: done in 1276s, epochs_run=6, best val tau=0.4033 (ep 1), thr=0.6398, peak_gpu_gb=25.732328448
+2026-11-20 21:21:47   HumanEvalPlus  tau=-0.1931 (n=17) tau_ex=0.0000 (n=8) auc=0.3866 | crash tau=0.1072 auc=0.5385 | silent auc=0.3355
+2026-11-20 21:21:47   MBPP           tau=0.5272 (n=38) tau_ex=0.3842 (n=17) auc=0.8725 | crash tau=0.4803 auc=0.7083 | silent auc=0.7814
+2026-11-20 21:21:47   BigCodeBench   tau=0.4139 (n=114) tau_ex=0.3666 (n=49) auc=0.7864 | crash tau=0.3611 auc=0.6659 | silent auc=0.6874
+2026-11-20 21:21:47   LiveCodeBench  tau=0.2327 (n=611) tau_ex=0.3936 (n=328) auc=0.6765 | crash tau=0.4366 auc=0.7176 | silent auc=0.5398
+2026-11-20 21:21:47   seed 43: training 4005 rows x <= 30 ep, pos_w=1.046
+2026-11-20 21:25:01     Ep01 loss=78.26 val_tau=0.3791 (194s)
+2026-11-20 21:28:17     Ep02 loss=67.05 val_tau=0.3571 (390s)
+2026-11-20 21:31:33     Ep03 loss=56.59 val_tau=0.3850 (586s)
+2026-11-20 21:34:50     Ep04 loss=42.28 val_tau=0.3691 (783s)
+2026-11-20 21:38:05     Ep05 loss=34.16 val_tau=0.3139 (978s)
+2026-11-20 21:41:21     Ep06 loss=26.81 val_tau=0.3528 (1174s)
+2026-11-20 21:44:35     Ep07 loss=21.74 val_tau=0.3525 (1368s)
+2026-11-20 21:47:49     Ep08 loss=15.39 val_tau=0.3085 (1562s)
+2026-11-20 21:47:49     early stop at Ep08
+2026-11-20 21:49:39 seed 43: done in 1671s, epochs_run=8, best val tau=0.3850 (ep 3), thr=0.5898, peak_gpu_gb=25.738077184
+2026-11-20 21:49:39   HumanEvalPlus  tau=-0.0827 (n=17) tau_ex=0.4082 (n=8) auc=0.4879 | crash tau=0.1072 auc=0.5385 | silent auc=0.4452
+2026-11-20 21:49:39   MBPP           tau=0.4662 (n=38) tau_ex=0.4803 (n=17) auc=0.8447 | crash tau=0.4803 auc=0.7083 | silent auc=0.7338
+2026-11-20 21:49:39   BigCodeBench   tau=0.4241 (n=114) tau_ex=0.3333 (n=49) auc=0.7959 | crash tau=0.3611 auc=0.6659 | silent auc=0.7007
+2026-11-20 21:49:39   LiveCodeBench  tau=0.2835 (n=611) tau_ex=0.3477 (n=328) auc=0.7223 | crash tau=0.4366 auc=0.7176 | silent auc=0.5350
+2026-11-20 21:49:40   seed 44: training 4005 rows x <= 30 ep, pos_w=1.046
+2026-11-20 21:52:55     Ep01 loss=77.42 val_tau=0.3841 (195s)
+2026-11-20 21:56:12     Ep02 loss=64.11 val_tau=0.3647 (392s)
+2026-11-20 21:59:27     Ep03 loss=51.07 val_tau=0.3311 (588s)
+2026-11-20 22:02:43     Ep04 loss=40.45 val_tau=0.3514 (784s)
+2026-11-20 22:05:37     Ep05 loss=31.64 val_tau=0.3475 (957s)
+2026-11-20 22:08:52     Ep06 loss=23.81 val_tau=0.3606 (1152s)
+2026-11-20 22:08:52     early stop at Ep06
+2026-11-20 22:10:42 seed 44: done in 1260s, epochs_run=6, best val tau=0.3841 (ep 1), thr=0.3927, peak_gpu_gb=25.738077184
+2026-11-20 22:10:42   HumanEvalPlus  tau=0.1011 (n=17) tau_ex=-0.2041 (n=8) auc=0.5749 | crash tau=0.1072 auc=0.5385 | silent auc=0.5395
+2026-11-20 22:10:42   MBPP           tau=0.5340 (n=38) tau_ex=0.5764 (n=17) auc=0.8828 | crash tau=0.4803 auc=0.7083 | silent auc=0.7991
+2026-11-20 22:10:42   BigCodeBench   tau=0.4249 (n=114) tau_ex=0.3666 (n=49) auc=0.7939 | crash tau=0.3611 auc=0.6659 | silent auc=0.6987
+2026-11-20 22:10:42   LiveCodeBench  tau=0.1849 (n=611) tau_ex=0.3974 (n=328) auc=0.6782 | crash tau=0.4366 auc=0.7176 | silent auc=0.4889
+2026-11-20 22:11:25 variant=alltests: built + tokenised 6843 rows in 31s; trace-group tokens median=333 max=512
+2026-11-20 22:11:25 k-fold K=5 (fold_seed=42): fold 0: train 3606 / inner-val 399 / scored 1005 rows; fold 1: train 3606 / inner-val 399 / scored 1005 rows; fold 2: train 3609 / inner-val 399 / scored 1002 rows; fold 3: train 3609 / inner-val 399 / scored 1002 rows; fold 4: train 3615 / inner-val 399 / scored 996 rows
+2026-11-20 22:11:25   fold 0/5 seed 42: train 3606 rows (1202 tasks), inner-val 399 rows (133 tasks), scored 1005 rows
+2026-11-20 22:11:26   seed 42: training 3606 rows x <= 30 ep, pos_w=1.035
+2026-11-20 22:14:22     Ep01 loss=70.14 val_tau=0.3948 (176s)
+2026-11-20 22:17:19     Ep02 loss=60.71 val_tau=0.4103 (353s)
+2026-11-20 22:20:14     Ep03 loss=52.04 val_tau=0.4317 (528s)
+2026-11-20 22:23:11     Ep04 loss=42.63 val_tau=0.4130 (705s)
+2026-11-20 22:26:06     Ep05 loss=35.37 val_tau=0.4244 (880s)
+2026-11-20 22:29:02     Ep06 loss=28.79 val_tau=0.4223 (1056s)
+2026-11-20 22:31:58     Ep07 loss=21.83 val_tau=0.4068 (1232s)
+2026-11-20 22:34:53     Ep08 loss=18.32 val_tau=0.4103 (1407s)
+2026-11-20 22:34:53     early stop at Ep08
+2026-11-20 22:35:45   fold 0 seed 42: done in 1460s, epochs_run=8, best inner-val tau=0.4317 (ep 3), thr=0.3119
+2026-11-20 22:35:45   fold 1/5 seed 42: train 3606 rows (1202 tasks), inner-val 399 rows (133 tasks), scored 1005 rows
+2026-11-20 22:35:45   seed 42: training 3606 rows x <= 30 ep, pos_w=1.064
+2026-11-20 22:38:39     Ep01 loss=69.81 val_tau=0.4172 (173s)
+2026-11-20 22:41:34     Ep02 loss=59.24 val_tau=0.4092 (349s)
+2026-11-20 22:44:28     Ep03 loss=50.21 val_tau=0.4269 (523s)
+2026-11-20 22:47:25     Ep04 loss=41.66 val_tau=0.4057 (700s)
+2026-11-20 22:50:21     Ep05 loss=32.58 val_tau=0.4129 (875s)
+2026-11-20 22:53:16     Ep06 loss=26.55 val_tau=0.3730 (1051s)
+2026-11-20 22:56:12     Ep07 loss=19.41 val_tau=0.3551 (1227s)
+2026-11-20 22:59:08     Ep08 loss=15.15 val_tau=0.3627 (1402s)
+2026-11-20 22:59:08     early stop at Ep08
+2026-11-20 23:00:00   fold 1 seed 42: done in 1454s, epochs_run=8, best inner-val tau=0.4269 (ep 3), thr=0.4196
+2026-11-20 23:00:00   fold 2/5 seed 42: train 3609 rows (1203 tasks), inner-val 399 rows (133 tasks), scored 1002 rows
+2026-11-20 23:00:00   seed 42: training 3609 rows x <= 30 ep, pos_w=1.021
+2026-11-20 23:02:54     Ep01 loss=68.20 val_tau=0.4331 (174s)
+2026-11-20 23:05:49     Ep02 loss=57.12 val_tau=0.4291 (349s)
+2026-11-20 23:08:45     Ep03 loss=48.27 val_tau=0.3929 (525s)
+2026-11-20 23:11:41     Ep04 loss=38.62 val_tau=0.3965 (701s)
+2026-11-20 23:14:37     Ep05 loss=30.86 val_tau=0.3890 (877s)
+2026-11-20 23:17:33     Ep06 loss=24.76 val_tau=0.4142 (1053s)
+2026-11-20 23:17:33     early stop at Ep06
+2026-11-20 23:18:25   fold 2 seed 42: done in 1105s, epochs_run=6, best inner-val tau=0.4331 (ep 1), thr=0.4656
+2026-11-20 23:18:25   fold 3/5 seed 42: train 3609 rows (1203 tasks), inner-val 399 rows (133 tasks), scored 1002 rows
+2026-11-20 23:18:25   seed 42: training 3609 rows x <= 30 ep, pos_w=1.017
+2026-11-20 23:21:20     Ep01 loss=68.63 val_tau=0.3861 (175s)
+2026-11-20 23:24:16     Ep02 loss=58.12 val_tau=0.3813 (351s)
+2026-11-20 23:27:10     Ep03 loss=48.20 val_tau=0.3892 (525s)
+2026-11-20 23:30:06     Ep04 loss=38.66 val_tau=0.3193 (701s)
+2026-11-20 23:33:01     Ep05 loss=30.87 val_tau=0.3768 (876s)
+2026-11-20 23:35:57     Ep06 loss=24.01 val_tau=0.3660 (1052s)
+2026-11-20 23:38:52     Ep07 loss=18.30 val_tau=0.3912 (1226s)
+2026-11-20 23:41:49     Ep08 loss=14.17 val_tau=0.3656 (1403s)
+2026-11-20 23:44:45     Ep09 loss=11.09 val_tau=0.4040 (1579s)
+2026-11-20 23:47:42     Ep10 loss=8.25 val_tau=0.3904 (1756s)
+2026-11-20 23:50:38     Ep11 loss=6.27 val_tau=0.3861 (1932s)
+2026-11-20 23:53:33     Ep12 loss=4.85 val_tau=0.3670 (2108s)
+2026-11-20 23:56:27     Ep13 loss=5.30 val_tau=0.3734 (2282s)
+2026-11-20 23:59:21     Ep14 loss=5.08 val_tau=0.3666 (2456s)
+2026-11-20 23:59:21     early stop at Ep14
+2026-11-21 00:00:13   fold 3 seed 42: done in 2508s, epochs_run=14, best inner-val tau=0.4040 (ep 9), thr=0.2885
+2026-11-21 00:00:13   fold 4/5 seed 42: train 3615 rows (1205 tasks), inner-val 399 rows (133 tasks), scored 996 rows
+2026-11-21 00:00:13   seed 42: training 3615 rows x <= 30 ep, pos_w=1.072
+2026-11-21 00:03:09     Ep01 loss=69.90 val_tau=0.4355 (176s)
+2026-11-21 00:06:05     Ep02 loss=60.59 val_tau=0.4421 (351s)
+2026-11-21 00:09:02     Ep03 loss=49.73 val_tau=0.4487 (529s)
+2026-11-21 00:11:59     Ep04 loss=38.00 val_tau=0.4470 (705s)
+2026-11-21 00:14:53     Ep05 loss=30.54 val_tau=0.4186 (880s)
+2026-11-21 00:17:48     Ep06 loss=21.92 val_tau=0.4192 (1055s)
+2026-11-21 00:20:44     Ep07 loss=17.62 val_tau=0.4450 (1231s)
+2026-11-21 00:23:40     Ep08 loss=13.47 val_tau=0.4376 (1407s)
+2026-11-21 00:23:40     early stop at Ep08
+2026-11-21 00:24:32   fold 4 seed 42: done in 1458s, epochs_run=8, best inner-val tau=0.4487 (ep 3), thr=0.3989
+2026-11-21 00:25:07 k-fold seed 42: OOF 5010 rows, each scored once; epochs_run per fold [8, 8, 6, 14, 8]
+2026-11-21 00:25:07   OOF HumanEvalPlus  tau=0.0961 [-0.025,0.205] (n=164) tau_ex=0.1150 (n=71) auc=0.5785 | crash tau=0.3388 auc=0.5826 | silent auc=0.5139
+2026-11-21 00:25:07   OOF MBPP           tau=0.2975 [0.221,0.367] (n=374) tau_ex=0.3847 (n=150) auc=0.7077 | crash tau=0.4619 auc=0.6629 | silent auc=0.5943
+2026-11-21 00:25:07   OOF BigCodeBench   tau=0.3212 [0.281,0.361] (n=1132) tau_ex=0.2838 (n=435) auc=0.7284 | crash tau=0.4189 auc=0.6865 | silent auc=0.6145
+2026-11-21 00:25:07   LCB fold-mean   tau=0.3293 tau_ex=0.3823 auc=0.7501 | crash tau=0.4366 auc=0.7176
+2026-11-23 03:25:03 variant=alltests: built + tokenised 6843 rows in 31s; trace-group tokens median=319 max=386
+2026-11-23 03:25:03 k-fold K=5 (fold_seed=42): fold 0: train 3606 / inner-val 399 / scored 1005 rows; fold 1: train 3606 / inner-val 399 / scored 1005 rows; fold 2: train 3609 / inner-val 399 / scored 1002 rows; fold 3: train 3609 / inner-val 399 / scored 1002 rows; fold 4: train 3615 / inner-val 399 / scored 996 rows
+2026-11-23 03:25:03   fold 0/5 seed 43: train 3606 rows (1202 tasks), inner-val 399 rows (133 tasks), scored 1005 rows
+2026-11-23 03:25:04   seed 43: training 3606 rows x <= 30 ep, pos_w=1.035
+2026-11-23 03:29:09     Ep01 loss=70.12 val_tau=0.3826 (245s)
+2026-11-23 03:31:50     Ep02 loss=60.60 val_tau=0.4197 (406s)
+2026-11-23 03:34:32     Ep03 loss=50.68 val_tau=0.4321 (567s)
+2026-11-23 03:36:42     Ep04 loss=40.97 val_tau=0.4253 (698s)
+2026-11-23 03:39:27     Ep05 loss=33.47 val_tau=0.4444 (862s)
+2026-11-23 03:42:19     Ep06 loss=27.97 val_tau=0.4094 (1035s)
+2026-11-23 03:46:19     Ep07 loss=23.31 val_tau=0.4109 (1274s)
+2026-11-23 03:50:19     Ep08 loss=17.00 val_tau=0.4077 (1514s)
+2026-11-23 03:54:17     Ep09 loss=12.03 val_tau=0.3980 (1753s)
+2026-11-23 03:58:15     Ep10 loss=8.56 val_tau=0.4083 (1990s)
+2026-11-23 03:58:15     early stop at Ep10
+2026-11-23 03:59:24   fold 0 seed 43: done in 2061s, epochs_run=10, best inner-val tau=0.4444 (ep 5), thr=0.5801
+2026-11-23 03:59:24   fold 1/5 seed 43: train 3606 rows (1202 tasks), inner-val 399 rows (133 tasks), scored 1005 rows
+2026-11-23 03:59:24   seed 43: training 3606 rows x <= 30 ep, pos_w=1.064
+2026-11-23 04:03:23     Ep01 loss=71.27 val_tau=0.4009 (239s)
+2026-11-23 04:07:22     Ep02 loss=61.38 val_tau=0.4136 (478s)
+2026-11-23 04:11:22     Ep03 loss=52.47 val_tau=0.4127 (718s)
+2026-11-23 04:15:00     Ep04 loss=42.51 val_tau=0.4184 (935s)
+2026-11-23 04:17:39     Ep05 loss=34.47 val_tau=0.4178 (1095s)
+2026-11-23 04:20:19     Ep06 loss=27.91 val_tau=0.4074 (1254s)
+2026-11-23 04:23:47     Ep07 loss=19.76 val_tau=0.3999 (1463s)
+2026-11-23 04:29:35 variant=alltests: built + tokenised 6843 rows in 38s; trace-group tokens median=319 max=386
+2026-11-23 04:29:35 k-fold K=5 (fold_seed=42): fold 0: train 3606 / inner-val 399 / scored 1005 rows; fold 1: train 3606 / inner-val 399 / scored 1005 rows; fold 2: train 3609 / inner-val 399 / scored 1002 rows; fold 3: train 3609 / inner-val 399 / scored 1002 rows; fold 4: train 3615 / inner-val 399 / scored 996 rows
+2026-11-23 04:29:35   fold 0 seed 43: outputs exist, reusing
+2026-11-23 04:29:35   fold 1/5 seed 43: train 3606 rows (1202 tasks), inner-val 399 rows (133 tasks), scored 1005 rows
+2026-11-23 04:29:36   seed 43: training 3606 rows x <= 30 ep, pos_w=1.064
+2026-11-23 04:31:58     Ep01 loss=71.01 val_tau=0.3878 (141s)
+2026-11-23 04:34:24     Ep02 loss=61.12 val_tau=0.4186 (288s)
+2026-11-23 04:36:41     Ep03 loss=51.67 val_tau=0.4120 (425s)
+2026-11-23 04:38:01     Ep04 loss=42.49 val_tau=0.3989 (505s)
+2026-11-23 04:40:08     Ep05 loss=34.96 val_tau=0.4265 (632s)
+2026-11-23 04:42:53     Ep06 loss=29.80 val_tau=0.3897 (797s)
+2026-11-23 04:45:37     Ep07 loss=22.16 val_tau=0.4129 (961s)
+2026-11-23 04:48:22     Ep08 loss=16.21 val_tau=0.3846 (1126s)
+2026-11-23 04:51:08     Ep09 loss=13.37 val_tau=0.3793 (1292s)
+2026-11-23 04:53:52     Ep10 loss=10.93 val_tau=0.3857 (1456s)
+2026-11-23 04:53:52     early stop at Ep10
+2026-11-23 04:54:39   fold 1 seed 43: done in 1504s, epochs_run=10, best inner-val tau=0.4265 (ep 5), thr=0.4375
+2026-11-23 04:54:39   fold 2/5 seed 43: train 3609 rows (1203 tasks), inner-val 399 rows (133 tasks), scored 1002 rows
+2026-11-23 04:54:39   seed 43: training 3609 rows x <= 30 ep, pos_w=1.021
+2026-11-23 04:57:24     Ep01 loss=68.50 val_tau=0.4037 (165s)
+2026-11-23 05:00:09     Ep02 loss=58.83 val_tau=0.4251 (330s)
+2026-11-23 05:02:55     Ep03 loss=49.30 val_tau=0.4264 (496s)
+2026-11-23 05:05:41     Ep04 loss=36.84 val_tau=0.3799 (662s)
+2026-11-23 05:08:26     Ep05 loss=30.13 val_tau=0.4033 (827s)
+2026-11-23 05:11:06     Ep06 loss=24.45 val_tau=0.3822 (987s)
+2026-11-23 05:13:49     Ep07 loss=30.04 val_tau=0.3552 (1150s)
+2026-11-23 05:16:33     Ep08 loss=17.85 val_tau=0.3805 (1313s)
+2026-11-23 05:16:33     early stop at Ep08
+2026-11-23 05:17:22   fold 2 seed 43: done in 1362s, epochs_run=8, best inner-val tau=0.4264 (ep 3), thr=0.2504
+2026-11-23 05:17:22   fold 3/5 seed 43: train 3609 rows (1203 tasks), inner-val 399 rows (133 tasks), scored 1002 rows
+2026-11-23 05:17:22   seed 43: training 3609 rows x <= 30 ep, pos_w=1.017
+2026-11-23 05:20:06     Ep01 loss=68.54 val_tau=0.4086 (164s)
+2026-11-23 05:22:48     Ep02 loss=60.18 val_tau=0.4077 (326s)
+2026-11-23 05:25:33     Ep03 loss=50.42 val_tau=0.4136 (491s)
+2026-11-23 05:28:19     Ep04 loss=42.20 val_tau=0.4193 (658s)
+2026-11-23 05:31:03     Ep05 loss=33.04 val_tau=0.4060 (821s)
+2026-11-23 05:33:47     Ep06 loss=26.68 val_tau=0.4030 (985s)
+2026-11-23 05:36:32     Ep07 loss=20.36 val_tau=0.3880 (1151s)
+2026-11-23 05:39:17     Ep08 loss=18.09 val_tau=0.3650 (1315s)
+2026-11-23 05:42:01     Ep09 loss=15.00 val_tau=0.3641 (1479s)
+2026-11-23 05:42:01     early stop at Ep09
+2026-11-23 05:42:49   fold 3 seed 43: done in 1527s, epochs_run=9, best inner-val tau=0.4193 (ep 4), thr=0.2673
+2026-11-23 05:42:49   fold 4/5 seed 43: train 3615 rows (1205 tasks), inner-val 399 rows (133 tasks), scored 996 rows
+2026-11-23 05:42:50   seed 43: training 3615 rows x <= 30 ep, pos_w=1.072
+2026-11-23 05:45:35     Ep01 loss=69.95 val_tau=0.4244 (166s)
+2026-11-23 05:48:22     Ep02 loss=58.79 val_tau=0.4173 (332s)
+2026-11-23 05:51:06     Ep03 loss=47.87 val_tau=0.4326 (497s)
+2026-11-23 05:53:53     Ep04 loss=38.44 val_tau=0.4209 (663s)
+2026-11-23 05:56:33     Ep05 loss=30.34 val_tau=0.4354 (824s)
+2026-11-23 05:59:18     Ep06 loss=24.35 val_tau=0.4217 (988s)
+2026-11-23 06:02:01     Ep07 loss=18.70 val_tau=0.4194 (1152s)
+2026-11-23 06:04:46     Ep08 loss=13.60 val_tau=0.4062 (1316s)
+2026-11-23 06:07:30     Ep09 loss=9.73 val_tau=0.4177 (1481s)
+2026-11-23 06:10:12     Ep10 loss=8.34 val_tau=0.4360 (1643s)
+2026-11-23 06:12:58     Ep11 loss=7.45 val_tau=0.4328 (1808s)
+2026-11-23 06:15:43     Ep12 loss=6.17 val_tau=0.4132 (1973s)
+2026-11-23 06:18:29     Ep13 loss=3.16 val_tau=0.4163 (2139s)
+2026-11-23 06:21:12     Ep14 loss=3.65 val_tau=0.4497 (2302s)
+2026-11-23 06:23:57     Ep15 loss=3.20 val_tau=0.4408 (2467s)
+2026-11-23 06:26:42     Ep16 loss=3.79 val_tau=0.4443 (2632s)
+2026-11-23 06:29:27     Ep17 loss=4.08 val_tau=0.4165 (2797s)
+2026-11-23 06:32:11     Ep18 loss=3.37 val_tau=0.4269 (2961s)
+2026-11-23 06:34:56     Ep19 loss=1.72 val_tau=0.4354 (3127s)
+2026-11-23 06:34:56     early stop at Ep19
+2026-11-23 06:35:45   fold 4 seed 43: done in 3175s, epochs_run=19, best inner-val tau=0.4497 (ep 14), thr=0.8174
+2026-11-23 06:36:22 k-fold seed 43: OOF 5010 rows, each scored once; epochs_run per fold [10, 10, 8, 9, 19]
+2026-11-23 06:36:22   OOF HumanEvalPlus  tau=0.1546 [0.038,0.269] (n=164) tau_ex=0.2237 (n=71) auc=0.6293 | crash tau=0.3388 auc=0.5826 | silent auc=0.5748
+2026-11-23 06:36:22   OOF MBPP           tau=0.2980 [0.227,0.374] (n=374) tau_ex=0.4258 (n=150) auc=0.7112 | crash tau=0.4619 auc=0.6629 | silent auc=0.5892
+2026-11-23 06:36:22   OOF BigCodeBench   tau=0.3016 [0.261,0.338] (n=1132) tau_ex=0.2763 (n=435) auc=0.7172 | crash tau=0.4189 auc=0.6865 | silent auc=0.6010
+2026-11-23 06:36:22   LCB fold-mean   tau=0.3375 tau_ex=0.3847 auc=0.7498 | crash tau=0.4366 auc=0.7176
+2026-11-23 06:36:22   fold 0/5 seed 44: train 3606 rows (1202 tasks), inner-val 399 rows (133 tasks), scored 1005 rows
+2026-11-23 06:36:22   seed 44: training 3606 rows x <= 30 ep, pos_w=1.035
+2026-11-23 06:39:07     Ep01 loss=69.21 val_tau=0.4080 (165s)
+2026-11-23 06:41:53     Ep02 loss=59.15 val_tau=0.3885 (331s)
+2026-11-23 06:44:34     Ep03 loss=49.88 val_tau=0.4337 (492s)
+2026-11-23 06:47:20     Ep04 loss=40.67 val_tau=0.4314 (658s)
+2026-11-23 06:50:04     Ep05 loss=32.64 val_tau=0.4452 (821s)
+2026-11-23 06:52:48     Ep06 loss=25.83 val_tau=0.4428 (986s)
+2026-11-23 06:55:30     Ep07 loss=20.15 val_tau=0.4442 (1148s)
+2026-11-23 06:58:14     Ep08 loss=13.45 val_tau=0.4321 (1312s)
+2026-11-23 07:00:58     Ep09 loss=10.75 val_tau=0.4396 (1476s)
+2026-11-23 07:03:43     Ep10 loss=9.61 val_tau=0.4158 (1641s)
+2026-11-23 07:03:43     early stop at Ep10
+2026-11-23 07:04:31   fold 0 seed 44: done in 1689s, epochs_run=10, best inner-val tau=0.4452 (ep 5), thr=0.6080
+2026-11-23 07:04:32   fold 1/5 seed 44: train 3606 rows (1202 tasks), inner-val 399 rows (133 tasks), scored 1005 rows
+2026-11-23 07:04:32   seed 44: training 3606 rows x <= 30 ep, pos_w=1.064
+2026-11-23 07:07:15     Ep01 loss=70.77 val_tau=0.3976 (163s)
+2026-11-23 07:09:58     Ep02 loss=59.73 val_tau=0.4197 (327s)
+2026-11-23 07:12:43     Ep03 loss=49.39 val_tau=0.4040 (492s)
+2026-11-23 07:15:28     Ep04 loss=39.40 val_tau=0.4252 (657s)
+2026-11-23 07:18:14     Ep05 loss=30.65 val_tau=0.3554 (822s)
+2026-11-23 07:20:59     Ep06 loss=24.38 val_tau=0.3977 (987s)
+2026-11-23 07:23:43     Ep07 loss=17.45 val_tau=0.4121 (1152s)
+2026-11-23 07:26:26     Ep08 loss=13.75 val_tau=0.4053 (1315s)
+2026-11-23 07:29:11     Ep09 loss=11.79 val_tau=0.3711 (1479s)
+2026-11-23 07:29:11     early stop at Ep09
+2026-11-23 07:30:00   fold 1 seed 44: done in 1528s, epochs_run=9, best inner-val tau=0.4252 (ep 4), thr=0.4579
+2026-11-23 07:30:00   fold 2/5 seed 44: train 3609 rows (1203 tasks), inner-val 399 rows (133 tasks), scored 1002 rows
+2026-11-23 07:30:00   seed 44: training 3609 rows x <= 30 ep, pos_w=1.021
+2026-11-23 07:32:45     Ep01 loss=68.61 val_tau=0.4359 (165s)
+2026-11-23 07:35:29     Ep02 loss=57.32 val_tau=0.4332 (329s)
+2026-11-23 07:38:14     Ep03 loss=47.20 val_tau=0.4390 (494s)
+2026-11-23 07:40:56     Ep04 loss=36.44 val_tau=0.3976 (656s)
+2026-11-23 07:43:40     Ep05 loss=29.32 val_tau=0.3981 (820s)
+2026-11-23 07:46:23     Ep06 loss=23.59 val_tau=0.4145 (983s)
+2026-11-23 07:49:07     Ep07 loss=17.85 val_tau=0.3794 (1147s)
+2026-11-23 07:51:49     Ep08 loss=13.04 val_tau=0.3708 (1309s)
+2026-11-23 07:51:49     early stop at Ep08
+2026-11-23 07:52:38   fold 2 seed 44: done in 1358s, epochs_run=8, best inner-val tau=0.4390 (ep 3), thr=0.6647
+2026-11-23 07:52:38   fold 3/5 seed 44: train 3609 rows (1203 tasks), inner-val 399 rows (133 tasks), scored 1002 rows
+2026-11-23 07:52:38   seed 44: training 3609 rows x <= 30 ep, pos_w=1.017
+2026-11-23 07:55:22     Ep01 loss=68.60 val_tau=0.3877 (164s)
+2026-11-23 07:58:08     Ep02 loss=56.49 val_tau=0.4049 (331s)
+2026-11-23 08:00:53     Ep03 loss=45.69 val_tau=0.4216 (495s)
+2026-11-23 08:03:40     Ep04 loss=37.15 val_tau=0.3844 (662s)
+2026-11-23 08:06:23     Ep05 loss=32.44 val_tau=0.3899 (826s)
+2026-11-23 08:09:09     Ep06 loss=26.22 val_tau=0.4217 (991s)
+2026-11-23 08:11:53     Ep07 loss=24.48 val_tau=0.3852 (1156s)
+2026-11-23 08:14:38     Ep08 loss=20.16 val_tau=0.3924 (1320s)
+2026-11-23 08:17:21     Ep09 loss=13.77 val_tau=0.3885 (1484s)
+2026-11-23 08:20:06     Ep10 loss=10.75 val_tau=0.3786 (1648s)
+2026-11-23 08:22:50     Ep11 loss=9.44 val_tau=0.3780 (1813s)
+2026-11-23 08:22:50     early stop at Ep11
+2026-11-23 08:23:39   fold 3 seed 44: done in 1861s, epochs_run=11, best inner-val tau=0.4217 (ep 6), thr=0.5198
+2026-11-23 08:23:39   fold 4/5 seed 44: train 3615 rows (1205 tasks), inner-val 399 rows (133 tasks), scored 996 rows
+2026-11-23 08:23:39   seed 44: training 3615 rows x <= 30 ep, pos_w=1.072
+2026-11-23 08:26:24     Ep01 loss=70.20 val_tau=0.4390 (165s)
+2026-11-23 08:29:11     Ep02 loss=58.49 val_tau=0.4545 (331s)
+2026-11-23 08:31:53     Ep03 loss=47.86 val_tau=0.4319 (494s)
+2026-11-23 08:34:37     Ep04 loss=39.11 val_tau=0.4338 (657s)
+2026-11-23 08:37:20     Ep05 loss=31.03 val_tau=0.4435 (820s)
+2026-11-23 08:40:04     Ep06 loss=25.91 val_tau=0.4120 (985s)
+2026-11-23 08:42:47     Ep07 loss=24.07 val_tau=0.4473 (1148s)
+2026-11-23 08:42:47     early stop at Ep07
+2026-11-23 08:43:36   fold 4 seed 44: done in 1197s, epochs_run=7, best inner-val tau=0.4545 (ep 2), thr=0.5018
+2026-11-23 08:44:18 k-fold seed 44: OOF 5010 rows, each scored once; epochs_run per fold [10, 9, 8, 11, 7]
+2026-11-23 08:44:18   OOF HumanEvalPlus  tau=0.1324 [0.009,0.249] (n=164) tau_ex=0.2697 (n=71) auc=0.6036 | crash tau=0.3388 auc=0.5826 | silent auc=0.5405
+2026-11-23 08:44:18   OOF MBPP           tau=0.3141 [0.244,0.383] (n=374) tau_ex=0.3303 (n=150) auc=0.7175 | crash tau=0.4619 auc=0.6629 | silent auc=0.6059
+2026-11-23 08:44:18   OOF BigCodeBench   tau=0.3375 [0.299,0.374] (n=1132) tau_ex=0.2914 (n=435) auc=0.7408 | crash tau=0.4189 auc=0.6865 | silent auc=0.6221
+2026-11-23 08:44:18   LCB fold-mean   tau=0.3231 tau_ex=0.3648 auc=0.7358 | crash tau=0.4366 auc=0.7176

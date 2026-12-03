@@ -1,0 +1,67 @@
+{
+ "config": {
+  "gen": "Llama",
+  "model_id": "meta-llama/Meta-Llama-3-8B-Instruct",
+  "rows": "c0fa2d9b9b7950d3105d2d350c4fa54bc60e52784d6177ebfbe72756c28245f1",
+  "n_rows": 2281,
+  "r1_think": "empty",
+  "dtype": "bf16",
+  "tokens": [
+   "last",
+   "last_code",
+   "first",
+   "first_code"
+  ],
+  "rel_layers": [
+   0.03125,
+   0.5,
+   0.625,
+   0.75,
+   0.875,
+   1.0
+  ],
+  "prompt_max_tokens": 4096
+ },
+ "layers_hidden_states_index": [
+  1,
+  16,
+  20,
+  24,
+  28,
+  32
+ ],
+ "shape": [
+  2281,
+  4,
+  6,
+  4096
+ ],
+ "dtype": "float16",
+ "axes": [
+  "row",
+  "token",
+  "layer",
+  "hidden"
+ ],
+ "token_names": [
+  "last",
+  "last_code",
+  "first",
+  "first_code"
+ ],
+ "n_errors": 0,
+ "prompt_source": {
+  "problems_csv": 2281
+ },
+ "code_source": {
+  "generation_cache": 2281
+ },
+ "n_prompt_truncated": 0,
+ "n_over_context": 2,
+ "inputs": [
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_Llama_v3fresh.parquet"
+ ]
+}

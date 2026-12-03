@@ -1,0 +1,39 @@
+power.py B=10000 workers=5 started 2026-11-23 09:12:07 UTC
+ICT-Eval: OOF seeds available [42, 43, 44]
+No-trace: OOF seeds available [42, 43, 44]
+All-tests: OOF seeds available [42, 43, 44]
+fold assignments identical across [('All-tests', 42), ('All-tests', 43), ('All-tests', 44), ('ICT-Eval', 42), ('ICT-Eval', 43), ('ICT-Eval', 44), ('No-trace', 42), ('No-trace', 43), ('No-trace', 44)]
+PRIMARY SEED SET (available for all three variants, rq2 rule): [42, 43, 44]
+GATE CHECK OK: every gated score ranks all non-crashing rows above all crashed rows (all seeds)
+rows=5010 problems={'HumanEvalPlus': 164, 'MBPP': 374, 'BigCodeBench': 1132} (total 1670)
+CHECK per-benchmark somers vs rq1.somers_prob and auc_w vs rq1.auc_within, 20 vectors: max |diff| = 2.22e-16
+BRUTE-FORCE pair counts (C-D, N-T_y per benchmark; pooled-within D) on real data, 20 vectors: max |diff| = 2.91e-11
+BRUTE-FORCE pooled-within D on a bootstrap resample (with duplicated problems): max |diff| = 5.55e-17
+SANITY vs rq1_FROZEN_v3 / rq2_out: Crash detector seed=None somers HumanEvalPlus: 0.195090 (frozen 0.195090) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: Crash detector seed=None somers MBPP: 0.341655 (frozen 0.341655) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: Crash detector seed=None somers BigCodeBench: 0.378724 (frozen 0.378724) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: ICT-Eval seed=42 somers HumanEvalPlus: 0.153207 (frozen 0.153207) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: ICT-Eval seed=42 somers MBPP: 0.326962 (frozen 0.326962) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: ICT-Eval seed=42 somers BigCodeBench: 0.345855 (frozen 0.345855) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: No-trace seed=42 somers HumanEvalPlus: 0.020099 (frozen 0.020099) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: No-trace seed=42 somers MBPP: 0.168828 (frozen 0.168828) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: No-trace seed=42 somers BigCodeBench: 0.227652 (frozen 0.227652) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: gated ICT-Eval seed=42 somers HumanEvalPlus: 0.247322 (frozen 0.247322) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: gated ICT-Eval seed=42 somers MBPP: 0.444678 (frozen 0.444678) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: gated ICT-Eval seed=42 somers BigCodeBench: 0.457369 (frozen 0.457369) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: gated No-trace seed=42 somers HumanEvalPlus: 0.238175 (frozen 0.238175) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: gated No-trace seed=42 somers MBPP: 0.415797 (frozen 0.415797) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: gated No-trace seed=42 somers BigCodeBench: 0.457198 (frozen 0.457198) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: ICT-Eval seed=42 auc_w pooled: 0.693185 (frozen 0.693185) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: Crash detector seed=None auc_w pooled: 0.667932 (frozen 0.667932) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: Prior (bench x gen pass rate) seed=None auc_w pooled: 0.500000 (frozen 0.500000) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: All-tests seed=42 auc_w pooled: 0.708445 (frozen 0.708445) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: Prior (bench x gen pass rate) seed=None somers HumanEvalPlus: 0.000000 (frozen 0.000000) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: Prior (bench x gen pass rate) seed=None somers MBPP: 0.000000 (frozen 0.000000) OK
+SANITY vs rq1_FROZEN_v3 / rq2_out: Prior (bench x gen pass rate) seed=None somers BigCodeBench: 0.000000 (frozen 0.000000) OK
+point somers HumanEvalPlus: crash 0.1951, prior 0.0000
+point somers MBPP: crash 0.3417, prior 0.0000
+point somers BigCodeBench: crash 0.3787, prior 0.0000
+point somers pooled_within: crash 0.3723, prior 0.0000
+bootstrap B=10000, V=20 vectors, 72s
+finished 2026-11-23 09:13:22 UTC; 56 rows

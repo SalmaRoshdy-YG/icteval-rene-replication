@@ -1,0 +1,148 @@
+{
+ "config": {
+  "data_dir": "/home/ubuntu/ICTEVAL",
+  "inputs": null,
+  "splits": "/home/ubuntu/ICTEVAL/baselines/folds/splits_fold1.json",
+  "problems_csv": null,
+  "split_report": "",
+  "allow_missing_splits": false,
+  "out": "/home/ubuntu/ICTEVAL/baselines/folds/lever_noexec_fold1.parquet",
+  "backbone": "google-t5/t5-large",
+  "seeds": [
+   42
+  ],
+  "epochs": 10,
+  "lr": 5e-05,
+  "warmup": 100,
+  "tasks_per_step": 16,
+  "programs_per_task": 4,
+  "micro_batch": 16,
+  "eval_batch_size": 64,
+  "max_len": 512,
+  "truncation": "balanced",
+  "precision": "bf16",
+  "grad_ckpt": true,
+  "device": "cuda",
+  "determinism_warn_only": false,
+  "max_rows": null,
+  "save_ckpt_dir": null,
+  "no_exec": true
+ },
+ "seeds": {
+  "42": {
+   "threshold": 0.4687906503677368,
+   "best_epoch": 7,
+   "best_step": 532,
+   "best_val_tau": 0.37668588987154206,
+   "history": [
+    {
+     "seed": 42,
+     "epoch": 1,
+     "step": 76,
+     "train_loss": 1.3222971223294735,
+     "val_tau": 0.2643788937324922
+    },
+    {
+     "seed": 42,
+     "epoch": 2,
+     "step": 152,
+     "train_loss": 0.6860376445478514,
+     "val_tau": 0.27592328942784
+    },
+    {
+     "seed": 42,
+     "epoch": 3,
+     "step": 228,
+     "train_loss": 0.6531876102089882,
+     "val_tau": 0.32288610688661623
+    },
+    {
+     "seed": 42,
+     "epoch": 4,
+     "step": 304,
+     "train_loss": 0.6181647978526982,
+     "val_tau": 0.354669339760999
+    },
+    {
+     "seed": 42,
+     "epoch": 5,
+     "step": 380,
+     "train_loss": 0.5951028674056655,
+     "val_tau": 0.34786097950546174
+    },
+    {
+     "seed": 42,
+     "epoch": 6,
+     "step": 456,
+     "train_loss": 0.5614169504689542,
+     "val_tau": 0.35806793081767535
+    },
+    {
+     "seed": 42,
+     "epoch": 7,
+     "step": 532,
+     "train_loss": 0.5380378627267323,
+     "val_tau": 0.37668588987154206
+    },
+    {
+     "seed": 42,
+     "epoch": 8,
+     "step": 608,
+     "train_loss": 0.5073626450213947,
+     "val_tau": 0.3685569218339383
+    },
+    {
+     "seed": 42,
+     "epoch": 9,
+     "step": 684,
+     "train_loss": 0.46604051602710234,
+     "val_tau": 0.3635746511012134
+    },
+    {
+     "seed": 42,
+     "epoch": 10,
+     "step": 760,
+     "train_loss": 0.44850862477170794,
+     "val_tau": 0.3642509615779015
+    }
+   ],
+   "eval_tau": {
+    "BigCodeBench/test": 0.27956979567935775,
+    "HumanEvalPlus/test": 0.2644010971253802,
+    "LiveCodeBench/heldout": 0.2839363588482994,
+    "MBPP/test": 0.35754009503698675
+   }
+  }
+ },
+ "inputs": [
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_HumanEvalPlus_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_MBPP_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_BigCodeBench_Qwen_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_DeepSeek_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_Llama_v3fresh.parquet",
+  "/home/ubuntu/ICTEVAL/rich_LiveCodeBench_Qwen_v3fresh.parquet"
+ ],
+ "runtime_s": 3439.1607315540314,
+ "log": [
+  "[data] 6843 rows; heldout=1833, test=1005, train=3606, val=399",
+  "[inputs] built 6843/6843; truncated 2747; no/yes ids (150, 4273)",
+  "[seed 42] train tasks=1202 rows=3606 val rows=399 steps/epoch=76 total=760",
+  "[seed 42] epoch 1 step 76 loss 1.3223 val_tau 0.2644",
+  "[seed 42] epoch 2 step 152 loss 0.6860 val_tau 0.2759",
+  "[seed 42] epoch 3 step 228 loss 0.6532 val_tau 0.3229",
+  "[seed 42] epoch 4 step 304 loss 0.6182 val_tau 0.3547",
+  "[seed 42] epoch 5 step 380 loss 0.5951 val_tau 0.3479",
+  "[seed 42] epoch 6 step 456 loss 0.5614 val_tau 0.3581",
+  "[seed 42] epoch 7 step 532 loss 0.5380 val_tau 0.3767",
+  "[seed 42] epoch 8 step 608 loss 0.5074 val_tau 0.3686",
+  "[seed 42] epoch 9 step 684 loss 0.4660 val_tau 0.3636",
+  "[seed 42] epoch 10 step 760 loss 0.4485 val_tau 0.3643",
+  "[seed 42] best epoch 7 val_tau 0.3767 thr 0.4688 eval tau {'BigCodeBench/test': 0.27956979567935775, 'HumanEvalPlus/test': 0.2644010971253802, 'LiveCodeBench/heldout': 0.2839363588482994, 'MBPP/test': 0.35754009503698675}"
+ ]
+}

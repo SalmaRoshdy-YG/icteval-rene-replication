@@ -1,0 +1,164 @@
+rq3.py FULL B=10000 workers=5 started 2026-11-23 14:48:34 UTC
+[sanity] splits.json carries the notebook's (unused) LCB split {'train': 1464, 'test': 186, 'val': 183}; every learned model treats LCB as 'heldout' (asserted per prediction file) -> LCB rows relabelled 'heldout' here
+[sanity] LCB rows=1833 problems=611 per generator {'DeepSeek': 611, 'Llama': 611, 'Qwen': 611}; all split 'heldout' (splits.json LCB block unused)
+[data] ICT-Eval: seed-split seeds [42, 43, 44]; every metrics json n_train=4005 n_val=498 (= train/val split rows of HE+/MBPP+/BCB only; LCB rows are split 'heldout')
+[data] ICT-Eval: k-fold seeds [42, 43, 44]; every fold json: leak_assertions=passed, train+val+scored tasks = 1,670 (= HE+/MBPP+/BCB tasks; no LCB task)
+[data] No-trace: seed-split seeds [42, 43, 44]; every metrics json n_train=4005 n_val=498 (= train/val split rows of HE+/MBPP+/BCB only; LCB rows are split 'heldout')
+[data] No-trace: k-fold seeds [42, 43, 44]; every fold json: leak_assertions=passed, train+val+scored tasks = 1,670 (= HE+/MBPP+/BCB tasks; no LCB task)
+[data] All-tests: seed-split seeds [42, 43, 44]; every metrics json n_train=4005 n_val=498 (= train/val split rows of HE+/MBPP+/BCB only; LCB rows are split 'heldout')
+[data] All-tests: k-fold seeds [42, 43, 44]; every fold json: leak_assertions=passed, train+val+scored tasks = 1,670 (= HE+/MBPP+/BCB tasks; no LCB task)
+[data] LEVER: 3 seed training lines all 'train rows=4005 ... val rows=498' and data line '[data] 6843 rows; heldout=1833, test=507, train=4005, val=498' (train = train split of HE+/MBPP+/BCB; the 1,833 LCB rows are 'heldout'); LCB score NaN: 0
+[data] LEVER: rows with error on LCB = 0; input_truncated on LCB = 0.901 (TEST 0.572)
+[data] RankEF: 3 seed training lines all 'train rows=4005 ... val rows=498' and data line '[data] 6843 rows; heldout=1833, test=507, train=4005, val=498' (train = train split of HE+/MBPP+/BCB; the 1,833 LCB rows are 'heldout'); LCB score NaN: 0
+[data] RankEF: rows with error on LCB = 0; input_truncated on LCB = 0.246 (TEST 0.000)
+[data] OPENIA: per seed the 3 generator probes' train/val rows sum to 4005/498 (seed 42 DeepSeek train 1335 val 166; seed 42 Llama train 1335 val 166; seed 42 Qwen train 1335 val 166; seed 43 DeepSeek train 1335 val 166; seed 43 Llama train 1335 val 166; seed 43 Qwen train 1335 val 166; seed 44 DeepSeek train 1335 val 166; seed 44 Llama train 1335 val 166; seed 44 Qwen train 1335 val 166); data line '[data] 6843 rows; heldout=1833, test=507, train=4005, val=498'; LCB score NaN: 0; rows with error on LCB = 0; input_truncated on LCB = 0.001 (TEST 0.000)
+[data] CODE-DiTing-7B: abstentions (NaN -> 0.5): LCB 72, HE+/MBPP+/BCB 2
+[data] CODE-DiTing-1.5B: abstentions (NaN -> 0.5): LCB 5, HE+/MBPP+/BCB 1
+[data] Vanilla (R1-Distill-32B) [base]: abstentions (-> 0.5) LCB 70 / 1833; HE+/MBPP+/BCB 11
+[data] Vanilla (R1-Distill-32B) [inputs]: abstentions (-> 0.5) LCB 66 / 1833; HE+/MBPP+/BCB 9
+[data] Vanilla (R1-Distill-32B) [trace]: abstentions (-> 0.5) LCB 65 / 1833; HE+/MBPP+/BCB 16
+[data] CodeJudge (R1-Distill-32B) [base]: abstentions (-> 0.5) LCB 92 / 1833; HE+/MBPP+/BCB 118
+[data] CodeJudge (R1-Distill-32B) [inputs]: abstentions (-> 0.5) LCB 79 / 1833; HE+/MBPP+/BCB 145
+[data] CodeJudge (R1-Distill-32B) [trace]: abstentions (-> 0.5) LCB 84 / 1833; HE+/MBPP+/BCB 109
+[data] ICE-Score (R1-Distill-32B) [base]: abstentions (-> 0.5) LCB 110 / 1833; HE+/MBPP+/BCB 9
+[data] ICE-Score (R1-Distill-32B) [inputs]: abstentions (-> 0.5) LCB 187 / 1833; HE+/MBPP+/BCB 18
+[data] ICE-Score (R1-Distill-32B) [trace]: abstentions (-> 0.5) LCB 92 / 1833; HE+/MBPP+/BCB 35
+[data] Vanilla (Qwen2.5-Coder-7B) [base]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] Vanilla (Qwen2.5-Coder-7B) [inputs]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] Vanilla (Qwen2.5-Coder-7B) [trace]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] CodeJudge (Qwen2.5-Coder-7B) [base]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] CodeJudge (Qwen2.5-Coder-7B) [inputs]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] CodeJudge (Qwen2.5-Coder-7B) [trace]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] ICE-Score (Qwen2.5-Coder-7B) [base]: abstentions (-> 0.5) LCB 16 / 1833; HE+/MBPP+/BCB 3
+[data] ICE-Score (Qwen2.5-Coder-7B) [inputs]: abstentions (-> 0.5) LCB 29 / 1833; HE+/MBPP+/BCB 23
+[data] ICE-Score (Qwen2.5-Coder-7B) [trace]: abstentions (-> 0.5) LCB 20 / 1833; HE+/MBPP+/BCB 3
+[data] Vanilla (Llama-3-8B) [base]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] Vanilla (Llama-3-8B) [inputs]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] Vanilla (Llama-3-8B) [trace]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] CodeJudge (Llama-3-8B) [base]: abstentions (-> 0.5) LCB 6 / 1833; HE+/MBPP+/BCB 4
+[data] CodeJudge (Llama-3-8B) [inputs]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] CodeJudge (Llama-3-8B) [trace]: abstentions (-> 0.5) LCB 0 / 1833; HE+/MBPP+/BCB 0
+[data] ICE-Score (Llama-3-8B) [base]: abstentions (-> 0.5) LCB 7 / 1833; HE+/MBPP+/BCB 17
+[data] ICE-Score (Llama-3-8B) [inputs]: abstentions (-> 0.5) LCB 20 / 1833; HE+/MBPP+/BCB 90
+[data] ICE-Score (Llama-3-8B) [trace]: abstentions (-> 0.5) LCB 329 / 1833; HE+/MBPP+/BCB 523
+[LCB] CHECK somers/tau per benchmark vs rq1.somers_prob/tau_prob and auc/auc_w/auc_sil_w vs rq1.metrics, 81 vectors: max |diff| = 2.22e-16
+[LCB] rows=1833 problems=611 non-crashing=1306 cells=3; bootstrap B=10000, 81 score vectors: 242s
+[TEST] CHECK somers/tau per benchmark vs rq1.somers_prob/tau_prob and auc/auc_w/auc_sil_w vs rq1.metrics, 64 vectors: max |diff| = 2.22e-16
+[TEST] rows=507 problems=169 non-crashing=419 cells=9; bootstrap B=10000, 64 score vectors: 457s
+[OOF] CHECK somers/tau per benchmark vs rq1.somers_prob/tau_prob and auc/auc_w/auc_sil_w vs rq1.metrics, 55 vectors: max |diff| = 2.22e-16
+[OOF] rows=5010 problems=1670 non-crashing=4098 cells=9; bootstrap B=10000, 55 score vectors: 296s
+[LCB] GATE CHECK OK: every gated score ranks all non-crashing rows above all crashed rows
+[sanity] LCB Crash detector seed=None tau LiveCodeBench: 0.436622 vs 0.436600 (trace_budget train_orig.log 'crash tau=0.4366') OK
+[sanity] LCB ICT-Eval seed=42 tau LiveCodeBench: 0.263684 vs 0.263700 (trace_budget train_orig.log LiveCodeBench tau) OK
+[sanity] LCB ICT-Eval seed=43 tau LiveCodeBench: 0.125137 vs 0.125100 (trace_budget train_orig.log LiveCodeBench tau) OK
+[sanity] LCB ICT-Eval seed=44 tau LiveCodeBench: 0.120762 vs 0.120800 (trace_budget train_orig.log LiveCodeBench tau) OK
+[sanity] LCB Crash detector seed=None auc pooled: 0.717589 vs 0.717600 (trace_budget train_orig.log crash auc) OK
+[sanity] LCB ICT-Eval seed=42 auc pooled: 0.675181 vs 0.675200 (trace_budget train_orig.log LCB auc) OK
+[sanity] LCB ICT-Eval seed=43 auc pooled: 0.610367 vs 0.610400 (trace_budget train_orig.log LCB auc) OK
+[sanity] LCB ICT-Eval seed=44 auc pooled: 0.606319 vs 0.606300 (trace_budget train_orig.log LCB auc) OK
+[sanity] TEST ICT-Eval seed=mean somers HumanEvalPlus: -0.226054 vs -0.226054 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Crash detector seed=None somers HumanEvalPlus: 0.045977 vs 0.045977 (rq1_FROZEN_v3 TEST crash) OK
+[sanity] TEST ICT-Eval seed=mean somers MBPP: 0.633670 vs 0.633670 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Crash detector seed=None somers MBPP: 0.393939 vs 0.393939 (rq1_FROZEN_v3 TEST crash) OK
+[sanity] TEST ICT-Eval seed=mean somers BigCodeBench: 0.422559 vs 0.422559 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Crash detector seed=None somers BigCodeBench: 0.326486 vs 0.326486 (rq1_FROZEN_v3 TEST crash) OK
+[sanity] TEST ICT-Eval seed=mean auc_w pooled: 0.740375 vs 0.740375 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Crash detector seed=None auc_w pooled: 0.659800 vs 0.659800 (rq1_FROZEN_v3 TEST crash) OK
+[sanity] TEST ICT-Eval seed=mean tau BigCodeBench: 0.358069 vs 0.358069 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Crash detector seed=None tau BigCodeBench: 0.361140 vs 0.361140 (rq1_FROZEN_v3 TEST crash) OK
+[sanity] TEST LEVER seed=mean somers HumanEvalPlus: 0.218391 vs 0.218391 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST LEVER seed=mean somers MBPP: 0.637710 vs 0.637710 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST LEVER seed=mean somers BigCodeBench: 0.383279 vs 0.383279 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST LEVER seed=mean auc_w pooled: 0.754647 vs 0.754647 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST LEVER seed=mean tau BigCodeBench: 0.324801 vs 0.324801 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST CODE-DiTing-7B seed=mean somers HumanEvalPlus: 0.448276 vs 0.448276 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST CODE-DiTing-7B seed=mean somers MBPP: 0.412121 vs 0.412121 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST CODE-DiTing-7B seed=mean somers BigCodeBench: 0.438919 vs 0.438919 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST CODE-DiTing-7B seed=mean auc_w pooled: 0.702351 vs 0.702351 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST CODE-DiTing-7B seed=mean tau BigCodeBench: 0.380105 vs 0.380105 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Vanilla (R1-Distill-32B) [base] seed=mean somers HumanEvalPlus: 0.827586 vs 0.827586 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Vanilla (R1-Distill-32B) [base] seed=mean somers MBPP: 0.355556 vs 0.355556 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Vanilla (R1-Distill-32B) [base] seed=mean somers BigCodeBench: 0.310486 vs 0.310486 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Vanilla (R1-Distill-32B) [base] seed=mean auc_w pooled: 0.633465 vs 0.633465 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST Vanilla (R1-Distill-32B) [base] seed=mean tau BigCodeBench: 0.322156 vs 0.322156 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST All-tests seed=mean somers HumanEvalPlus: -0.072797 vs -0.072797 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST All-tests seed=mean somers MBPP: 0.606734 vs 0.606734 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST All-tests seed=mean somers BigCodeBench: 0.496793 vs 0.496793 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST All-tests seed=mean auc_w pooled: 0.771625 vs 0.771625 (rq1_FROZEN_v3 TEST) OK
+[sanity] TEST All-tests seed=mean tau BigCodeBench: 0.420973 vs 0.420973 (rq1_FROZEN_v3 TEST) OK
+[sanity] OOF ICT-Eval [OOF] seed=42 somers BigCodeBench: 0.345855 vs 0.345855 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF ICT-Eval [OOF] seed=42 auc_w pooled: 0.693185 vs 0.693185 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF ICT-Eval [OOF] seed=43 somers BigCodeBench: 0.339215 vs 0.339215 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF ICT-Eval [OOF] seed=43 auc_w pooled: 0.696204 vs 0.696204 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF ICT-Eval [OOF] seed=44 somers BigCodeBench: 0.389898 vs 0.389898 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF ICT-Eval [OOF] seed=44 auc_w pooled: 0.713654 vs 0.713654 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF No-trace [OOF] seed=42 somers BigCodeBench: 0.227652 vs 0.227652 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF No-trace [OOF] seed=42 auc_w pooled: 0.607711 vs 0.607711 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF No-trace [OOF] seed=43 somers BigCodeBench: 0.194322 vs 0.194322 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF No-trace [OOF] seed=43 auc_w pooled: 0.599271 vs 0.599271 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF No-trace [OOF] seed=44 somers BigCodeBench: 0.232651 vs 0.232651 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF No-trace [OOF] seed=44 auc_w pooled: 0.612879 vs 0.612879 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF gated ICT-Eval [OOF] seed=42 somers BigCodeBench: 0.457369 vs 0.457369 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF gated ICT-Eval [OOF] seed=42 auc_w pooled: 0.735622 vs 0.735622 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF gated ICT-Eval [OOF] seed=43 somers BigCodeBench: 0.448789 vs 0.448789 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF gated ICT-Eval [OOF] seed=43 auc_w pooled: 0.737229 vs 0.737229 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF gated ICT-Eval [OOF] seed=44 somers BigCodeBench: 0.468052 vs 0.468052 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF gated ICT-Eval [OOF] seed=44 auc_w pooled: 0.747952 vs 0.747952 (rq2_FROZEN rq2_seeds OOF) OK
+[sanity] OOF gated ICT-Eval - gated No-trace pooled-within somers: +0.005190 vs power_FROZEN +0.005190 OK
+[cross-check, notebook PATCH M LCB tau] Vanilla·DeepSeek: ours 0.733 vs notebook 0.733
+[cross-check, notebook PATCH M LCB tau] CodeJudge·DeepSeek: ours 0.648 vs notebook 0.648
+[cross-check, notebook PATCH M LCB tau] ICE-Score·Qwen: ours 0.513 vs notebook 0.513
+[cross-check, notebook PATCH M LCB tau] CodeJudge+trace·Qwen: ours 0.550 vs notebook 0.550
+[cross-check] notebook final ICT-Eval checkpoint (a different single model) LCB tau 0.188 (lcb_diagnosis.json); ours seed-split mean 0.170, k-fold mean 0.133
+[cross-check] LEVER seed 42 LCB tau: ours 0.3048 vs meta eval_tau 0.3048
+[cross-check] LEVER seed 43 LCB tau: ours 0.3586 vs meta eval_tau 0.3586
+[cross-check] LEVER seed 44 LCB tau: ours 0.3121 vs meta eval_tau 0.3121
+[cross-check] RankEF seed 42 LCB tau: ours 0.3298 vs meta eval_tau 0.3298
+[cross-check] RankEF seed 43 LCB tau: ours 0.1102 vs meta eval_tau 0.1102
+[cross-check] RankEF seed 44 LCB tau: ours 0.0843 vs meta eval_tau 0.0843
+[cross-check] OPENIA seed 42 LCB tau: ours 0.5897 vs meta eval_tau 0.5897
+[cross-check] OPENIA seed 43 LCB tau: ours 0.5865 vs meta eval_tau 0.5865
+[cross-check] OPENIA seed 44 LCB tau: ours 0.5901 vs meta eval_tau 0.5901
+[sanity] LCB Crash detector somers_wp: 0.399390 vs audit_rq3/lcb_within_problem.csv 0.399390 OK
+[sanity] LCB Crash detector somers: 0.429010 vs audit_rq3/lcb_within_problem.csv 0.429010 OK
+[sanity] LCB ICT-Eval somers_wp: 0.126016 vs audit_rq3/lcb_within_problem.csv 0.126016 OK
+[sanity] LCB ICT-Eval somers: 0.204267 vs audit_rq3/lcb_within_problem.csv 0.204267 OK
+[sanity] LCB No-trace somers_wp: -0.048780 vs audit_rq3/lcb_within_problem.csv -0.048780 OK
+[sanity] LCB No-trace somers: 0.148425 vs audit_rq3/lcb_within_problem.csv 0.148425 OK
+[sanity] LCB All-tests somers_wp: 0.451728 vs audit_rq3/lcb_within_problem.csv 0.451728 OK
+[sanity] LCB All-tests somers: 0.281061 vs audit_rq3/lcb_within_problem.csv 0.281061 OK
+[sanity] LCB LEVER somers_wp: 0.307419 vs audit_rq3/lcb_within_problem.csv 0.307419 OK
+[sanity] LCB LEVER somers: 0.390932 vs audit_rq3/lcb_within_problem.csv 0.390932 OK
+[sanity] LCB CODE-DiTing-7B somers_wp: 0.727134 vs audit_rq3/lcb_within_problem.csv 0.727134 OK
+[sanity] LCB CODE-DiTing-7B somers: 0.762020 vs audit_rq3/lcb_within_problem.csv 0.762020 OK
+[sanity] LCB Vanilla (R1-Distill-32B) [base] somers_wp: 0.862805 vs audit_rq3/lcb_within_problem.csv 0.862805 OK
+[sanity] LCB Vanilla (R1-Distill-32B) [base] somers: 0.749426 vs audit_rq3/lcb_within_problem.csv 0.749426 OK
+[sanity] LCB CodeJudge (R1-Distill-32B) [base] somers_wp: 0.823171 vs audit_rq3/lcb_within_problem.csv 0.823171 OK
+[sanity] LCB CodeJudge (R1-Distill-32B) [base] somers: 0.678413 vs audit_rq3/lcb_within_problem.csv 0.678413 OK
+[sanity] LCB ICE-Score (R1-Distill-32B) [base] somers_wp: 0.714939 vs audit_rq3/lcb_within_problem.csv 0.714939 OK
+[sanity] LCB ICE-Score (R1-Distill-32B) [base] somers: 0.607881 vs audit_rq3/lcb_within_problem.csv 0.607881 OK
+[sanity] LCB Vanilla (Qwen2.5-Coder-7B) [base] somers_wp: 0.269817 vs audit_rq3/lcb_within_problem.csv 0.269817 OK
+[sanity] LCB Vanilla (Qwen2.5-Coder-7B) [base] somers: 0.436507 vs audit_rq3/lcb_within_problem.csv 0.436507 OK
+[sanity] LCB Vanilla (Llama-3-8B) [base] somers_wp: 0.062500 vs audit_rq3/lcb_within_problem.csv 0.062500 OK
+[sanity] LCB Vanilla (Llama-3-8B) [base] somers: 0.300961 vs audit_rq3/lcb_within_problem.csv 0.300961 OK
+[sanity] LCB Exposed-test pass rate [uses expected outputs] somers_wp: 0.981707 vs audit_rq3/lcb_within_problem.csv 0.981707 OK
+[sanity] LCB Exposed-test pass rate [uses expected outputs] somers: 0.836199 vs audit_rq3/lcb_within_problem.csv 0.836199 OK
+[sanity] LCB [diag] difficulty only (LCB metadata) somers: 0.661573 vs audit_rq3/lcb_within_problem.csv 0.661573 OK
+[sanity] LCB Crash detector w/o timeouts [sensitivity] somers: 0.2387 vs audit_rq3/timeout_effect.txt 0.239 OK
+[sanity] 0 FAILED checks
+[gap] best judge by OOF pooled-within Somers' D (HE+/MBPP+/BCB only): Vanilla (R1-Distill-32B) [trace] (0.4565); runner-up CodeJudge (R1-Distill-32B) [trace]
+[regimes] LCB Somers diff per trained model (mean/min/max/n/n>0):
+                                                                      mean    min    max  count  <lambda_0>
+regime                              comparison                                                             
+k-fold mean (mean of 5 fold models) ICT-Eval - No-trace             -0.043 -0.076 -0.019      3           0
+                                    gated ICT-Eval - gated No-trace -0.040 -0.046 -0.036      3           0
+seed-split (1 model per seed)       ICT-Eval - No-trace              0.056 -0.037  0.201      3           2
+                                    gated ICT-Eval - gated No-trace -0.010 -0.034  0.034      3           1
+single fold model                   ICT-Eval - No-trace             -0.019 -0.322  0.162     15           6
+                                    gated ICT-Eval - gated No-trace -0.030 -0.118  0.016     15           2
+[cost] notebook chars/4 base-judge estimates parsed: 36 (judge x framework x benchmark)
+[cost] ICT-Eval end-to-end timing read from /home/ubuntu/icteval_work/rq3_timing/results/full_20261123_1143/; LCB timeouts: {'to_trace': 10, 'to_label': 8, 'n': 102, 'n_to': 21, 'n_to_tests': 99, 'n_to_crashed': 20, 'share': 0.9067578335835719, 'share_wait': 0.8401257484762767, 'mean_wo': 1.3564951205101543, 'median_wo': 0.28159336699172854, 'p90_wo': 3.5437215389683843, 'e2e_mean_wo': 1.3711798895534162, 'e2e_median_wo': 0.2960384309408255, 'mean': 11.552892374200633, 'median': 0.4713942584930919, 'max_to_tests': 11}
+[cost] timing trace match: {'HumanEvalPlus': {'n': 51, 'text': 51, 'full': 51, 'norm': 51, 'same': 51, 'text_miss_norm_ok': 0, 'norm_miss': 0, 'norm_miss_tasks': [], 'text_ok_full_miss': 0}, 'MBPP': {'n': 102, 'text': 102, 'full': 102, 'norm': 102, 'same': 102, 'text_miss_norm_ok': 0, 'norm_miss': 0, 'norm_miss_tasks': [], 'text_ok_full_miss': 0}, 'BigCodeBench': {'n': 102, 'text': 78, 'full': 77, 'norm': 96, 'same': 102, 'text_miss_norm_ok': 18, 'norm_miss': 6, 'norm_miss_tasks': ['BigCodeBench/131', 'BigCodeBench/236', 'BigCodeBench/739'], 'text_ok_full_miss': 1}, 'LiveCodeBench': {'n': 102, 'text': 102, 'full': 99, 'norm': 102, 'same': 102, 'text_miss_norm_ok': 0, 'norm_miss': 0, 'norm_miss_tasks': [], 'text_ok_full_miss': 3}}; BCB mismatches with temp-dir names in the diff: 18
+[diffcheck] Pre-fix check (analysis/audit_rq3_final/rq3_out_before_fixes/rq3_long.csv, 3685 rows): 3685 rows present in the new output, 0 missing; 0 differing values outside the Holm columns; Holm p / family size changed in 447 rows, all in families H0-3/H0-3 (272), H0-3/H0-3 sensitivity: crash w/o timeouts (175); 50 rows added (OPENIA). per-column mismatches: {'a': 0, 'b': 0, 'a_value': 0, 'b_value': 0, 'diff': 0, 'sd_seeds': 0, 'n_seeds': 0, 'lo': 0, 'hi': 0, 'B': 0, 'B_valid': 0, 'n_rows': 0, 'n_prob': 0, 'n_sil': 0, 'lo5': 0, 'ub95': 0, 'se': 0, 'mde': 0, 'p': 0, 'sesoi_conv': 0, 'ns_conv': 0, 'eq_conv': 0, 'ci_estimable': 0, 'p_str': 0, 'best_judge_by_OOF': 0}
+[LCB] contrasts with < 95% valid replicates: 0
+finished 2026-11-23 15:05:25 UTC; rq3_long rows=3735

@@ -1,0 +1,5 @@
+benchmark,n,same_tests,match_text,match_full,match_norm,errors
+BigCodeBench,102,1.0,0.7647058823529411,0.7549019607843137,0.9411764705882353,0
+HumanEvalPlus,51,1.0,1.0,1.0,1.0,0
+LiveCodeBench,102,1.0,1.0,0.9705882352941176,1.0,0
+MBPP,102,1.0,1.0,1.0,1.0,0

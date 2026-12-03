@@ -1,0 +1,20 @@
+Vanilla (R1-Distill-32B): abstentions in RQ1 population (HE+/MBPP/BCB)=11 (all 4 benchmarks incl. LCB=81)
+Vanilla (Llama-3-8B): abstentions in RQ1 population (HE+/MBPP/BCB)=0 (all 4 benchmarks incl. LCB=0)
+Vanilla (Qwen2.5-Coder-7B): abstentions in RQ1 population (HE+/MBPP/BCB)=0 (all 4 benchmarks incl. LCB=0)
+CodeJudge (R1-Distill-32B): abstentions in RQ1 population (HE+/MBPP/BCB)=118 (all 4 benchmarks incl. LCB=210)
+CodeJudge (Llama-3-8B): abstentions in RQ1 population (HE+/MBPP/BCB)=4 (all 4 benchmarks incl. LCB=10)
+CodeJudge (Qwen2.5-Coder-7B): abstentions in RQ1 population (HE+/MBPP/BCB)=0 (all 4 benchmarks incl. LCB=0)
+ICE-Score (R1-Distill-32B): abstentions in RQ1 population (HE+/MBPP/BCB)=9 (all 4 benchmarks incl. LCB=119)
+ICE-Score (Llama-3-8B): abstentions in RQ1 population (HE+/MBPP/BCB)=17 (all 4 benchmarks incl. LCB=24)
+ICE-Score (Qwen2.5-Coder-7B): abstentions in RQ1 population (HE+/MBPP/BCB)=3 (all 4 benchmarks incl. LCB=19)
+CODE-DiTing-7B: abstentions(NaN->0.5) in RQ1 population=2 (incl. LCB=74)
+CODE-DiTing-1.5B: abstentions(NaN->0.5) in RQ1 population=1 (incl. LCB=6)
+RankEF [TEST seeds 42/43/44]: 507 test rows scored
+CodeScore-NL [TEST seeds 42/43/44]: 507 test rows scored; no OOF run exists -> TEST only
+OPENIA [TEST seeds 42/43/44]: 507 test rows scored
+LEVER [OOF]: 5 folds, 5010 OOF rows (each exactly once; folds == ICT-Eval OOF folds)
+LEVER no-exec (control) [OOF]: 5 folds, 5010 OOF rows (each exactly once; folds == ICT-Eval OOF folds)
+RankEF [OOF]: 5 folds, 5010 OOF rows (each exactly once; folds == ICT-Eval OOF folds)
+OPENIA [OOF]: 5 folds, 5010 OOF rows (each exactly once; folds == ICT-Eval OOF folds)
+TEST rows=507 problems=169 ; OOF rows=5010
+Youden thresholds on val-split rows (zero-shot methods / references): Prior (bench x gen pass rate)=0.5267; Prior x not-crashed=0.4597; Exposed-test pass rate [uses expected outputs]=1; CODE-DiTing-7B=1; CODE-DiTing-1.5B=0.4286; Vanilla (R1-Distill-32B)=1; Vanilla (Llama-3-8B)=1; Vanilla (Qwen2.5-Coder-7B)=1; CodeJudge (R1-Distill-32B)=0.5; CodeJudge (Llama-3-8B)=1; CodeJudge (Qwen2.5-Coder-7B)=1; ICE-Score (R1-Distill-32B)=1; ICE-Score (Llama-3-8B)=1; ICE-Score (Qwen2.5-Coder-7B)=1

@@ -1,0 +1,13 @@
+metric,term,share_of_total_ss
+auc,backbonexscaffold,0.03743379312136987
+auc,backbonexevidence,0.009070405143012758
+auc,backbonexcell,0.21231607342209613
+auc,scaffoldxevidence,0.0016554451066063153
+auc,scaffoldxcell,0.013334524242063366
+auc,evidencexcell,0.022452660478509325
+auc_sil,backbonexscaffold,0.032021395616647144
+auc_sil,backbonexevidence,0.002874385417345321
+auc_sil,backbonexcell,0.2282930366587173
+auc_sil,scaffoldxevidence,0.0012800709620803693
+auc_sil,scaffoldxcell,0.01074963319738635
+auc_sil,evidencexcell,0.0056524054927277086

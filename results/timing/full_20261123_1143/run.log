@@ -1,0 +1,442 @@
+11:43:16 start: 11:43:16 up 3 days, 18:23,  2 users,  load average: 0.87, 2.68, 4.12 | GPU 0, NVIDIA H100 PCIe, 0 %, 0 MiB, 81559 MiB | procs []
+11:43:22 population rows {'BigCodeBench': 342, 'HumanEvalPlus': 51, 'LiveCodeBench': 1833, 'MBPP': 114}; sample {('BigCodeBench', 'DeepSeek'): 34, ('BigCodeBench', 'Llama'): 34, ('BigCodeBench', 'Qwen'): 34, ('HumanEvalPlus', 'DeepSeek'): 17, ('HumanEvalPlus', 'Llama'): 17, ('HumanEvalPlus', 'Qwen'): 17, ('LiveCodeBench', 'DeepSeek'): 34, ('LiveCodeBench', 'Llama'): 34, ('LiveCodeBench', 'Qwen'): 34, ('MBPP', 'DeepSeek'): 34, ('MBPP', 'Llama'): 34, ('MBPP', 'Qwen'): 34}
+11:43:29 problem specs loaded
+11:43:31 [trace 1/357] HumanEvalPlus/Qwen/HumanEval/28 n_exp=52 t=0.019s to=0 match=True/True ok
+11:43:31 [trace 2/357] HumanEvalPlus/DeepSeek/HumanEval/7 n_exp=52 t=0.021s to=0 match=True/True ok
+11:43:31 [trace 3/357] HumanEvalPlus/Llama/HumanEval/6 n_exp=34 t=0.040s to=0 match=True/True ok
+11:43:31 [trace 4/357] HumanEvalPlus/DeepSeek/HumanEval/57 n_exp=54 t=0.023s to=0 match=True/True ok
+11:43:31 [trace 5/357] HumanEvalPlus/DeepSeek/HumanEval/70 n_exp=54 t=0.027s to=0 match=True/True ok
+11:43:32 [trace 6/357] HumanEvalPlus/Qwen/HumanEval/35 n_exp=51 t=0.014s to=0 match=True/True ok
+11:43:32 [trace 7/357] HumanEvalPlus/Llama/HumanEval/26 n_exp=52 t=0.024s to=0 match=True/True ok
+11:43:32 [trace 8/357] HumanEvalPlus/Llama/HumanEval/70 n_exp=54 t=0.020s to=0 match=True/True ok
+11:43:32 [trace 9/357] HumanEvalPlus/Qwen/HumanEval/57 n_exp=54 t=0.016s to=0 match=True/True ok
+11:43:32 [trace 10/357] HumanEvalPlus/Qwen/HumanEval/22 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:32 [trace 11/357] HumanEvalPlus/DeepSeek/HumanEval/26 n_exp=52 t=0.029s to=0 match=True/True ok
+11:43:32 [trace 12/357] HumanEvalPlus/DeepSeek/HumanEval/59 n_exp=52 t=0.023s to=0 match=True/True ok
+11:43:32 [trace 13/357] HumanEvalPlus/Llama/HumanEval/8 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:32 [trace 14/357] HumanEvalPlus/Qwen/HumanEval/59 n_exp=52 t=0.025s to=0 match=True/True ok
+11:43:32 [trace 15/357] HumanEvalPlus/DeepSeek/HumanEval/8 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:33 [trace 16/357] HumanEvalPlus/Llama/HumanEval/163 n_exp=52 t=0.030s to=0 match=True/True ok
+11:43:33 [trace 17/357] HumanEvalPlus/DeepSeek/HumanEval/163 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:33 [trace 18/357] HumanEvalPlus/Qwen/HumanEval/8 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:33 [trace 19/357] HumanEvalPlus/Qwen/HumanEval/163 n_exp=52 t=0.031s to=0 match=True/True ok
+11:43:33 [trace 20/357] HumanEvalPlus/Qwen/HumanEval/7 n_exp=52 t=0.024s to=0 match=True/True ok
+11:43:33 [trace 21/357] HumanEvalPlus/Llama/HumanEval/22 n_exp=52 t=0.024s to=0 match=True/True ok
+11:43:33 [trace 22/357] HumanEvalPlus/Llama/HumanEval/57 n_exp=54 t=0.026s to=0 match=True/True ok
+11:43:33 [trace 23/357] HumanEvalPlus/Qwen/HumanEval/6 n_exp=34 t=0.032s to=0 match=True/True ok
+11:43:33 [trace 24/357] HumanEvalPlus/Llama/HumanEval/55 n_exp=25 t=0.014s to=0 match=True/True ok
+11:43:33 [trace 25/357] HumanEvalPlus/DeepSeek/HumanEval/151 n_exp=54 t=0.022s to=0 match=True/True ok
+11:43:34 [trace 26/357] HumanEvalPlus/DeepSeek/HumanEval/6 n_exp=34 t=0.037s to=0 match=True/True ok
+11:43:34 [trace 27/357] HumanEvalPlus/Llama/HumanEval/28 n_exp=52 t=0.019s to=0 match=True/True ok
+11:43:34 [trace 28/357] HumanEvalPlus/Llama/HumanEval/7 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:34 [trace 29/357] HumanEvalPlus/Llama/HumanEval/35 n_exp=51 t=0.014s to=0 match=True/True ok
+11:43:34 [trace 30/357] HumanEvalPlus/Llama/HumanEval/151 n_exp=54 t=0.020s to=0 match=True/True ok
+11:43:34 [trace 31/357] HumanEvalPlus/DeepSeek/HumanEval/55 n_exp=25 t=0.022s to=0 match=True/True ok
+11:43:34 [trace 32/357] HumanEvalPlus/DeepSeek/HumanEval/22 n_exp=52 t=0.024s to=0 match=True/True ok
+11:43:34 [trace 33/357] HumanEvalPlus/DeepSeek/HumanEval/23 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:34 [trace 34/357] HumanEvalPlus/DeepSeek/HumanEval/35 n_exp=51 t=0.015s to=0 match=True/True ok
+11:43:34 [trace 35/357] HumanEvalPlus/Llama/HumanEval/139 n_exp=41 t=0.014s to=0 match=True/True ok
+11:43:35 [trace 36/357] HumanEvalPlus/Llama/HumanEval/23 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:35 [trace 37/357] HumanEvalPlus/Llama/HumanEval/108 n_exp=54 t=0.034s to=0 match=True/True ok
+11:43:35 [trace 38/357] HumanEvalPlus/DeepSeek/HumanEval/108 n_exp=54 t=0.062s to=0 match=True/True ok
+11:43:35 [trace 39/357] HumanEvalPlus/Qwen/HumanEval/70 n_exp=54 t=0.023s to=0 match=True/True ok
+11:43:35 [trace 40/357] HumanEvalPlus/Qwen/HumanEval/151 n_exp=54 t=0.020s to=0 match=True/True ok
+11:43:35 [trace 41/357] HumanEvalPlus/DeepSeek/HumanEval/28 n_exp=52 t=0.015s to=0 match=True/True ok
+11:43:35 [trace 42/357] HumanEvalPlus/DeepSeek/HumanEval/139 n_exp=41 t=0.037s to=0 match=True/True ok
+11:43:35 [trace 43/357] HumanEvalPlus/Qwen/HumanEval/23 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:35 [trace 44/357] HumanEvalPlus/Qwen/HumanEval/26 n_exp=52 t=0.026s to=0 match=True/True ok
+11:43:35 [trace 45/357] HumanEvalPlus/DeepSeek/HumanEval/62 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:36 [trace 46/357] HumanEvalPlus/Llama/HumanEval/62 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:36 [trace 47/357] HumanEvalPlus/Qwen/HumanEval/55 n_exp=25 t=0.013s to=0 match=True/True ok
+11:43:36 [trace 48/357] HumanEvalPlus/Qwen/HumanEval/139 n_exp=41 t=0.032s to=0 match=True/True ok
+11:43:36 [trace 49/357] HumanEvalPlus/Qwen/HumanEval/62 n_exp=52 t=0.019s to=0 match=True/True ok
+11:43:36 [trace 50/357] HumanEvalPlus/Llama/HumanEval/59 n_exp=52 t=0.071s to=0 match=True/True ok
+11:43:36 [trace 51/357] HumanEvalPlus/Qwen/HumanEval/108 n_exp=54 t=0.038s to=0 match=True/True ok
+11:43:36 [trace 52/357] MBPP/Llama/MBPP/405 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:36 [trace 53/357] MBPP/DeepSeek/MBPP/19 n_exp=52 t=0.014s to=0 match=True/True ok
+11:43:36 [trace 54/357] MBPP/Llama/MBPP/398 n_exp=52 t=0.019s to=0 match=True/True ok
+11:43:37 [trace 55/357] MBPP/Qwen/MBPP/280 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:37 [trace 56/357] MBPP/Llama/MBPP/139 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:37 [trace 57/357] MBPP/Llama/MBPP/462 n_exp=31 t=0.052s to=0 match=True/True ok
+11:43:37 [trace 58/357] MBPP/Qwen/MBPP/137 n_exp=51 t=0.025s to=0 match=True/True ok
+11:43:37 [trace 59/357] MBPP/DeepSeek/MBPP/773 n_exp=14 t=0.006s to=0 match=True/True ok
+11:43:37 [trace 60/357] MBPP/Qwen/MBPP/56 n_exp=52 t=0.018s to=0 match=True/True ok
+11:43:37 [trace 61/357] MBPP/DeepSeek/MBPP/242 n_exp=52 t=0.012s to=0 match=True/True ok
+11:43:37 [trace 62/357] MBPP/DeepSeek/MBPP/479 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:37 [trace 63/357] MBPP/DeepSeek/MBPP/280 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:37 [trace 64/357] MBPP/DeepSeek/MBPP/405 n_exp=52 t=0.018s to=0 match=True/True ok
+11:43:37 [trace 65/357] MBPP/Llama/MBPP/242 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:38 [trace 66/357] MBPP/Llama/MBPP/773 n_exp=14 t=0.006s to=0 match=True/True ok
+11:43:38 [trace 67/357] MBPP/DeepSeek/MBPP/264 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:38 [trace 68/357] MBPP/DeepSeek/MBPP/589 n_exp=44 t=0.020s to=0 match=True/True ok
+11:43:38 [trace 69/357] MBPP/Qwen/MBPP/244 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:38 [trace 70/357] MBPP/Llama/MBPP/230 n_exp=52 t=0.012s to=0 match=True/True ok
+11:43:38 [trace 71/357] MBPP/Llama/MBPP/282 n_exp=52 t=0.019s to=0 match=True/True ok
+11:43:38 [trace 72/357] MBPP/DeepSeek/MBPP/250 n_exp=52 t=0.017s to=0 match=True/True ok
+11:43:38 [trace 73/357] MBPP/Llama/MBPP/726 n_exp=52 t=0.021s to=0 match=True/True ok
+11:43:38 [trace 74/357] MBPP/DeepSeek/MBPP/137 n_exp=51 t=0.026s to=0 match=True/True ok
+11:43:38 [trace 75/357] MBPP/Qwen/MBPP/264 n_exp=52 t=0.014s to=0 match=True/True ok
+11:43:39 [trace 76/357] MBPP/Qwen/MBPP/720 n_exp=52 t=0.024s to=0 match=True/True ok
+11:43:39 [trace 77/357] MBPP/DeepSeek/MBPP/459 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:39 [trace 78/357] MBPP/Qwen/MBPP/773 n_exp=14 t=0.006s to=0 match=True/True ok
+11:43:39 [trace 79/357] MBPP/DeepSeek/MBPP/56 n_exp=52 t=0.014s to=0 match=True/True ok
+11:43:39 [trace 80/357] MBPP/Qwen/MBPP/624 n_exp=52 t=0.012s to=0 match=True/True ok
+11:43:39 [trace 81/357] MBPP/Llama/MBPP/18 n_exp=52 t=0.018s to=0 match=True/True ok
+11:43:39 [trace 82/357] MBPP/Qwen/MBPP/230 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:39 [trace 83/357] MBPP/Qwen/MBPP/398 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:39 [trace 84/357] MBPP/Llama/MBPP/644 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:39 [trace 85/357] MBPP/Qwen/MBPP/18 n_exp=52 t=0.021s to=0 match=True/True ok
+11:43:39 [trace 86/357] MBPP/Llama/MBPP/589 n_exp=44 t=0.024s to=0 match=True/True ok
+11:43:40 [trace 87/357] MBPP/Qwen/MBPP/256 n_exp=52 t=0.060s to=0 match=True/True ok
+11:43:40 [trace 88/357] MBPP/Qwen/MBPP/139 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:40 [trace 89/357] MBPP/DeepSeek/MBPP/244 n_exp=52 t=0.014s to=0 match=True/True ok
+11:43:40 [trace 90/357] MBPP/Qwen/MBPP/405 n_exp=52 t=0.019s to=0 match=True/True ok
+11:43:40 [trace 91/357] MBPP/Qwen/MBPP/589 n_exp=44 t=0.016s to=0 match=True/True ok
+11:43:40 [trace 92/357] MBPP/Qwen/MBPP/796 n_exp=52 t=0.019s to=0 match=True/True ok
+11:43:40 [trace 93/357] MBPP/Qwen/MBPP/757 n_exp=52 t=0.046s to=0 match=True/True ok
+11:43:40 [trace 94/357] MBPP/DeepSeek/MBPP/18 n_exp=52 t=0.024s to=0 match=True/True ok
+11:43:40 [trace 95/357] MBPP/Llama/MBPP/479 n_exp=52 t=0.012s to=0 match=True/True ok
+11:43:40 [trace 96/357] MBPP/Qwen/MBPP/799 n_exp=54 t=0.013s to=0 match=True/True ok
+11:43:41 [trace 97/357] MBPP/DeepSeek/MBPP/799 n_exp=54 t=0.018s to=0 match=True/True ok
+11:43:41 [trace 98/357] MBPP/Llama/MBPP/19 n_exp=52 t=0.014s to=0 match=True/True ok
+11:43:41 [trace 99/357] MBPP/Qwen/MBPP/614 n_exp=52 t=0.024s to=0 match=True/True ok
+11:43:41 [trace 100/357] MBPP/DeepSeek/MBPP/726 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:41 [trace 101/357] MBPP/Llama/MBPP/459 n_exp=52 t=0.025s to=0 match=True/True ok
+11:43:41 [trace 102/357] MBPP/Llama/MBPP/244 n_exp=52 t=0.018s to=0 match=True/True ok
+11:43:41 [trace 103/357] MBPP/DeepSeek/MBPP/139 n_exp=52 t=0.014s to=0 match=True/True ok
+11:43:41 [trace 104/357] MBPP/DeepSeek/MBPP/644 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:41 [trace 105/357] MBPP/DeepSeek/MBPP/398 n_exp=52 t=0.027s to=0 match=True/True ok
+11:43:41 [trace 106/357] MBPP/DeepSeek/MBPP/245 n_exp=52 t=0.116s to=0 match=True/True ok
+11:43:42 [trace 107/357] MBPP/Llama/MBPP/95 n_exp=52 t=0.023s to=0 match=True/True ok
+11:43:42 [trace 108/357] MBPP/Llama/MBPP/245 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:42 [trace 109/357] MBPP/Qwen/MBPP/57 n_exp=52 t=0.023s to=0 match=True/True ok
+11:43:42 [trace 110/357] MBPP/Qwen/MBPP/479 n_exp=52 t=0.017s to=0 match=True/True ok
+11:43:42 [trace 111/357] MBPP/DeepSeek/MBPP/614 n_exp=52 t=0.018s to=0 match=True/True ok
+11:43:42 [trace 112/357] MBPP/DeepSeek/MBPP/100 n_exp=52 t=0.041s to=0 match=True/True ok
+11:43:42 [trace 113/357] MBPP/Llama/MBPP/614 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:42 [trace 114/357] MBPP/Qwen/MBPP/92 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:42 [trace 115/357] MBPP/Llama/MBPP/624 n_exp=52 t=0.012s to=0 match=True/True ok
+11:43:42 [trace 116/357] MBPP/Llama/MBPP/100 n_exp=52 t=0.025s to=0 match=True/True ok
+11:43:43 [trace 117/357] MBPP/DeepSeek/MBPP/462 n_exp=31 t=0.034s to=0 match=True/True ok
+11:43:43 [trace 118/357] MBPP/Qwen/MBPP/644 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:43 [trace 119/357] MBPP/Llama/MBPP/57 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:43 [trace 120/357] MBPP/DeepSeek/MBPP/92 n_exp=52 t=0.021s to=0 match=True/True ok
+11:43:43 [trace 121/357] MBPP/Qwen/MBPP/95 n_exp=52 t=0.021s to=0 match=True/True ok
+11:43:43 [trace 122/357] MBPP/DeepSeek/MBPP/256 n_exp=52 t=0.025s to=0 match=True/True ok
+11:43:43 [trace 123/357] MBPP/DeepSeek/MBPP/6 n_exp=53 t=0.017s to=0 match=True/True ok
+11:43:43 [trace 124/357] MBPP/DeepSeek/MBPP/624 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:43 [trace 125/357] MBPP/Llama/MBPP/720 n_exp=52 t=0.025s to=0 match=True/True ok
+11:43:43 [trace 126/357] MBPP/Qwen/MBPP/462 n_exp=31 t=0.027s to=0 match=True/True ok
+11:43:44 [trace 127/357] MBPP/Llama/MBPP/250 n_exp=52 t=0.015s to=0 match=True/True ok
+11:43:44 [trace 128/357] MBPP/Llama/MBPP/256 n_exp=52 t=0.068s to=0 match=True/True ok
+11:43:44 [trace 129/357] MBPP/Qwen/MBPP/245 n_exp=52 t=0.090s to=0 match=True/True ok
+11:43:44 [trace 130/357] MBPP/Llama/MBPP/796 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:44 [trace 131/357] MBPP/Llama/MBPP/799 n_exp=54 t=0.012s to=0 match=True/True ok
+11:43:44 [trace 132/357] MBPP/Qwen/MBPP/19 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:44 [trace 133/357] MBPP/Qwen/MBPP/100 n_exp=52 t=0.032s to=0 match=True/True ok
+11:43:44 [trace 134/357] MBPP/Llama/MBPP/264 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:44 [trace 135/357] MBPP/DeepSeek/MBPP/720 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:45 [trace 136/357] MBPP/DeepSeek/MBPP/282 n_exp=52 t=0.021s to=0 match=True/True ok
+11:43:45 [trace 137/357] MBPP/Llama/MBPP/56 n_exp=52 t=0.014s to=0 match=True/True ok
+11:43:45 [trace 138/357] MBPP/Qwen/MBPP/242 n_exp=52 t=0.025s to=0 match=True/True ok
+11:43:45 [trace 139/357] MBPP/DeepSeek/MBPP/230 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:45 [trace 140/357] MBPP/Llama/MBPP/92 n_exp=52 t=0.013s to=0 match=True/True ok
+11:43:45 [trace 141/357] MBPP/Qwen/MBPP/282 n_exp=52 t=0.023s to=0 match=True/True ok
+11:43:45 [trace 142/357] MBPP/Llama/MBPP/6 n_exp=53 t=0.031s to=0 match=True/True ok
+11:43:45 [trace 143/357] MBPP/Llama/MBPP/757 n_exp=52 t=0.065s to=0 match=True/True ok
+11:43:45 [trace 144/357] MBPP/Llama/MBPP/137 n_exp=51 t=0.026s to=0 match=True/True ok
+11:43:46 [trace 145/357] MBPP/Llama/MBPP/280 n_exp=52 t=0.020s to=0 match=True/True ok
+11:43:46 [trace 146/357] MBPP/DeepSeek/MBPP/757 n_exp=52 t=0.032s to=0 match=True/True ok
+11:43:46 [trace 147/357] MBPP/DeepSeek/MBPP/95 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:46 [trace 148/357] MBPP/Qwen/MBPP/726 n_exp=52 t=0.023s to=0 match=True/True ok
+11:43:46 [trace 149/357] MBPP/DeepSeek/MBPP/796 n_exp=52 t=0.015s to=0 match=True/True ok
+11:43:46 [trace 150/357] MBPP/DeepSeek/MBPP/57 n_exp=52 t=0.017s to=0 match=True/True ok
+11:43:46 [trace 151/357] MBPP/Qwen/MBPP/6 n_exp=53 t=0.015s to=0 match=True/True ok
+11:43:46 [trace 152/357] MBPP/Qwen/MBPP/250 n_exp=52 t=0.022s to=0 match=True/True ok
+11:43:46 [trace 153/357] MBPP/Qwen/MBPP/459 n_exp=52 t=0.016s to=0 match=True/True ok
+11:43:47 [trace 154/357] BigCodeBench/Qwen/BigCodeBench/352 n_exp=2 t=1.119s to=0 match=True/True ok
+11:43:48 [trace 155/357] BigCodeBench/Qwen/BigCodeBench/779 n_exp=2 t=0.117s to=0 match=True/True ok
+11:43:48 [trace 156/357] BigCodeBench/Llama/BigCodeBench/329 n_exp=2 t=0.066s to=0 match=False/True ok
+11:43:48 [trace 157/357] BigCodeBench/Qwen/BigCodeBench/287 n_exp=2 t=0.217s to=0 match=True/True ok
+11:43:48 [trace 158/357] BigCodeBench/Qwen/BigCodeBench/1130 n_exp=2 t=0.066s to=0 match=False/True ok
+11:43:49 [trace 159/357] BigCodeBench/Llama/BigCodeBench/950 n_exp=2 t=0.217s to=0 match=True/True ok
+11:43:50 [trace 160/357] BigCodeBench/Llama/BigCodeBench/143 n_exp=3 t=0.868s to=0 match=True/True ok
+11:43:51 [trace 161/357] BigCodeBench/DeepSeek/BigCodeBench/302 n_exp=2 t=1.269s to=0 match=True/True ok
+11:43:51 [trace 162/357] BigCodeBench/Qwen/BigCodeBench/1136 n_exp=2 t=0.268s to=0 match=False/True ok
+11:43:51 [trace 163/357] BigCodeBench/Qwen/BigCodeBench/207 n_exp=2 t=0.167s to=0 match=True/True ok
+11:43:52 [trace 164/357] BigCodeBench/DeepSeek/BigCodeBench/336 n_exp=2 t=0.117s to=0 match=False/True ok
+11:43:53 [trace 165/357] BigCodeBench/Qwen/BigCodeBench/551 n_exp=2 t=1.369s to=0 match=True/True ok
+11:43:55 [trace 166/357] BigCodeBench/DeepSeek/BigCodeBench/551 n_exp=2 t=1.470s to=0 match=True/True ok
+11:43:55 [trace 167/357] BigCodeBench/Qwen/BigCodeBench/329 n_exp=2 t=0.066s to=0 match=False/True ok
+11:43:55 [trace 168/357] BigCodeBench/Llama/BigCodeBench/544 n_exp=2 t=0.067s to=0 match=True/True ok
+11:43:56 [trace 169/357] BigCodeBench/Llama/BigCodeBench/467 n_exp=3 t=0.919s to=0 match=True/True ok
+11:43:56 [trace 170/357] BigCodeBench/DeepSeek/BigCodeBench/1027 n_exp=2 t=0.066s to=0 match=True/True ok
+11:43:56 [trace 171/357] BigCodeBench/Qwen/BigCodeBench/328 n_exp=2 t=0.066s to=0 match=True/True ok
+11:43:56 [trace 172/357] BigCodeBench/DeepSeek/BigCodeBench/1039 n_exp=2 t=0.117s to=0 match=True/True ok
+11:43:58 [trace 173/357] BigCodeBench/DeepSeek/BigCodeBench/236 n_exp=3 t=1.470s to=0 match=False/False ok
+11:43:58 [trace 174/357] BigCodeBench/Llama/BigCodeBench/287 n_exp=2 t=0.217s to=0 match=True/True ok
+11:43:59 [trace 175/357] BigCodeBench/DeepSeek/BigCodeBench/467 n_exp=3 t=1.068s to=0 match=True/True ok
+11:44:00 [trace 176/357] BigCodeBench/Llama/BigCodeBench/869 n_exp=3 t=0.367s to=0 match=True/True ok
+11:44:01 [trace 177/357] BigCodeBench/Llama/BigCodeBench/94 n_exp=4 t=1.219s to=0 match=True/True ok
+11:44:03 [trace 178/357] BigCodeBench/DeepSeek/BigCodeBench/94 n_exp=4 t=1.319s to=0 match=True/True ok
+11:44:03 [trace 179/357] BigCodeBench/Llama/BigCodeBench/207 n_exp=2 t=0.167s to=0 match=True/True ok
+11:44:03 [trace 180/357] BigCodeBench/Llama/BigCodeBench/434 n_exp=4 t=0.367s to=0 match=True/True ok
+11:44:03 [trace 181/357] BigCodeBench/Llama/BigCodeBench/1130 n_exp=2 t=0.066s to=0 match=False/True ok
+11:44:05 [trace 182/357] BigCodeBench/Llama/BigCodeBench/236 n_exp=3 t=1.420s to=0 match=True/True ok
+11:44:06 [trace 183/357] BigCodeBench/Qwen/BigCodeBench/447 n_exp=4 t=1.370s to=0 match=True/True ok
+11:44:06 [trace 184/357] BigCodeBench/Qwen/BigCodeBench/1027 n_exp=2 t=0.066s to=0 match=True/True ok
+11:44:07 [trace 185/357] BigCodeBench/DeepSeek/BigCodeBench/131 n_exp=2 t=0.116s to=0 match=True/True ok
+11:44:07 [trace 186/357] BigCodeBench/Llama/BigCodeBench/199 n_exp=2 t=0.367s to=0 match=True/True ok
+11:44:08 [trace 187/357] BigCodeBench/Qwen/BigCodeBench/467 n_exp=3 t=1.068s to=0 match=True/True ok
+11:44:08 [trace 188/357] BigCodeBench/DeepSeek/BigCodeBench/544 n_exp=2 t=0.066s to=0 match=True/True ok
+11:44:09 [trace 189/357] BigCodeBench/Llama/BigCodeBench/739 n_exp=2 t=0.066s to=0 match=False/False ok
+11:44:09 [trace 190/357] BigCodeBench/Qwen/BigCodeBench/1134 n_exp=2 t=0.116s to=0 match=False/True ok
+11:44:10 [trace 191/357] BigCodeBench/Llama/BigCodeBench/230 n_exp=2 t=1.470s to=0 match=True/True ok
+11:44:12 [trace 192/357] BigCodeBench/Llama/BigCodeBench/302 n_exp=2 t=1.219s to=0 match=True/True ok
+11:44:13 [trace 193/357] BigCodeBench/Qwen/BigCodeBench/302 n_exp=2 t=1.269s to=0 match=True/True ok
+11:44:13 [trace 194/357] BigCodeBench/Llama/BigCodeBench/131 n_exp=2 t=0.117s to=0 match=False/False ok
+11:44:13 [trace 195/357] BigCodeBench/Qwen/BigCodeBench/336 n_exp=2 t=0.067s to=0 match=False/True ok
+11:44:14 [trace 196/357] BigCodeBench/Qwen/BigCodeBench/143 n_exp=3 t=0.969s to=0 match=True/True ok
+11:44:14 [trace 197/357] BigCodeBench/DeepSeek/BigCodeBench/1130 n_exp=2 t=0.066s to=0 match=False/True ok
+11:44:16 [trace 198/357] BigCodeBench/Llama/BigCodeBench/447 n_exp=4 t=1.320s to=0 match=True/True ok
+11:44:17 [trace 199/357] BigCodeBench/DeepSeek/BigCodeBench/442 n_exp=3 t=1.169s to=0 match=True/True ok
+11:44:17 [trace 200/357] BigCodeBench/Llama/BigCodeBench/1027 n_exp=2 t=0.066s to=0 match=True/True ok
+11:44:18 [trace 201/357] BigCodeBench/DeepSeek/BigCodeBench/950 n_exp=2 t=0.217s to=0 match=True/True ok
+11:44:18 [trace 202/357] BigCodeBench/DeepSeek/BigCodeBench/549 n_exp=2 t=0.317s to=0 match=True/True ok
+11:44:18 [trace 203/357] BigCodeBench/Llama/BigCodeBench/1039 n_exp=2 t=0.117s to=0 match=True/True ok
+11:44:18 [trace 204/357] BigCodeBench/Llama/BigCodeBench/1129 n_exp=2 t=0.168s to=0 match=False/True ok
+11:44:20 [trace 205/357] BigCodeBench/Qwen/BigCodeBench/94 n_exp=4 t=1.269s to=0 match=True/True ok
+11:44:20 [trace 206/357] BigCodeBench/DeepSeek/BigCodeBench/1129 n_exp=2 t=0.167s to=0 match=False/True ok
+11:44:20 [trace 207/357] BigCodeBench/DeepSeek/BigCodeBench/329 n_exp=2 t=0.067s to=0 match=False/True ok
+11:44:20 [trace 208/357] BigCodeBench/DeepSeek/BigCodeBench/1134 n_exp=2 t=0.116s to=0 match=False/True ok
+11:44:22 [trace 209/357] BigCodeBench/DeepSeek/BigCodeBench/230 n_exp=2 t=1.571s to=0 match=True/True ok
+11:44:22 [trace 210/357] BigCodeBench/DeepSeek/BigCodeBench/207 n_exp=2 t=0.167s to=0 match=True/True ok
+11:44:22 [trace 211/357] BigCodeBench/DeepSeek/BigCodeBench/604 n_exp=2 t=0.116s to=0 match=True/True ok
+11:44:23 [trace 212/357] BigCodeBench/DeepSeek/BigCodeBench/352 n_exp=2 t=1.068s to=0 match=True/True ok
+11:44:24 [trace 213/357] BigCodeBench/DeepSeek/BigCodeBench/434 n_exp=4 t=0.367s to=0 match=True/True ok
+11:44:28 [trace 214/357] BigCodeBench/Llama/BigCodeBench/451 n_exp=4 t=3.926s to=0 match=True/True ok
+11:44:28 [trace 215/357] BigCodeBench/Qwen/BigCodeBench/1129 n_exp=2 t=0.167s to=0 match=False/True ok
+11:44:28 [trace 216/357] BigCodeBench/DeepSeek/BigCodeBench/779 n_exp=2 t=0.117s to=0 match=True/True ok
+11:44:28 [trace 217/357] BigCodeBench/Llama/BigCodeBench/744 n_exp=4 t=0.067s to=0 match=True/True ok
+11:44:29 [trace 218/357] BigCodeBench/Qwen/BigCodeBench/604 n_exp=2 t=0.116s to=0 match=True/True ok
+11:44:30 [trace 219/357] BigCodeBench/Qwen/BigCodeBench/442 n_exp=3 t=1.118s to=0 match=True/True ok
+11:44:30 [trace 220/357] BigCodeBench/Qwen/BigCodeBench/950 n_exp=2 t=0.167s to=0 match=True/True ok
+11:44:31 [trace 221/357] BigCodeBench/Llama/BigCodeBench/442 n_exp=3 t=1.170s to=0 match=True/True ok
+11:44:32 [trace 222/357] BigCodeBench/Llama/BigCodeBench/352 n_exp=2 t=1.018s to=0 match=True/True ok
+11:44:33 [trace 223/357] BigCodeBench/DeepSeek/BigCodeBench/328 n_exp=2 t=0.066s to=0 match=True/True ok
+11:44:33 [trace 224/357] BigCodeBench/DeepSeek/BigCodeBench/287 n_exp=2 t=0.168s to=0 match=True/True ok
+11:44:34 [trace 225/357] BigCodeBench/Qwen/BigCodeBench/744 n_exp=4 t=0.819s to=0 match=True/True ok
+11:44:34 [trace 226/357] BigCodeBench/Qwen/BigCodeBench/739 n_exp=2 t=0.066s to=0 match=False/False ok
+11:44:34 [trace 227/357] BigCodeBench/Llama/BigCodeBench/1136 n_exp=2 t=0.066s to=0 match=True/True ok
+11:44:36 [trace 228/357] BigCodeBench/Qwen/BigCodeBench/230 n_exp=2 t=1.469s to=0 match=True/True ok
+11:44:36 [trace 229/357] BigCodeBench/DeepSeek/BigCodeBench/1136 n_exp=2 t=0.216s to=0 match=False/True ok
+11:44:37 [trace 230/357] BigCodeBench/DeepSeek/BigCodeBench/447 n_exp=4 t=1.219s to=0 match=True/True ok
+11:44:39 [trace 231/357] BigCodeBench/Llama/BigCodeBench/551 n_exp=2 t=1.319s to=0 match=True/True ok
+11:44:39 [trace 232/357] BigCodeBench/Qwen/BigCodeBench/1039 n_exp=2 t=0.117s to=0 match=True/True ok
+11:44:40 [trace 233/357] BigCodeBench/Llama/BigCodeBench/1066 n_exp=2 t=0.969s to=0 match=True/True ok
+11:44:40 [trace 234/357] BigCodeBench/Llama/BigCodeBench/328 n_exp=2 t=0.067s to=0 match=True/True ok
+11:44:40 [trace 235/357] BigCodeBench/Qwen/BigCodeBench/544 n_exp=2 t=0.066s to=0 match=True/True ok
+11:44:41 [trace 236/357] BigCodeBench/DeepSeek/BigCodeBench/869 n_exp=3 t=0.367s to=0 match=True/True ok
+11:44:41 [trace 237/357] BigCodeBench/Qwen/BigCodeBench/131 n_exp=2 t=0.116s to=0 match=False/False ok
+11:44:42 [trace 238/357] BigCodeBench/DeepSeek/BigCodeBench/744 n_exp=4 t=0.818s to=0 match=True/True ok
+11:44:42 [trace 239/357] BigCodeBench/Llama/BigCodeBench/604 n_exp=2 t=0.117s to=0 match=True/True ok
+11:44:42 [trace 240/357] BigCodeBench/Qwen/BigCodeBench/549 n_exp=2 t=0.367s to=0 match=True/True ok
+11:44:43 [trace 241/357] BigCodeBench/Qwen/BigCodeBench/199 n_exp=2 t=0.317s to=0 match=True/True ok
+11:44:44 [trace 242/357] BigCodeBench/DeepSeek/BigCodeBench/143 n_exp=3 t=0.918s to=0 match=True/True ok
+11:44:44 [trace 243/357] BigCodeBench/Llama/BigCodeBench/1134 n_exp=2 t=0.117s to=0 match=False/True ok
+11:44:44 [trace 244/357] BigCodeBench/Llama/BigCodeBench/336 n_exp=2 t=0.066s to=0 match=False/True ok
+11:44:45 [trace 245/357] BigCodeBench/Qwen/BigCodeBench/1066 n_exp=2 t=0.918s to=0 match=True/True ok
+11:44:49 [trace 246/357] BigCodeBench/Qwen/BigCodeBench/451 n_exp=4 t=3.723s to=0 match=True/True ok
+11:44:49 [trace 247/357] BigCodeBench/Qwen/BigCodeBench/434 n_exp=4 t=0.367s to=0 match=True/True ok
+11:44:50 [trace 248/357] BigCodeBench/Qwen/BigCodeBench/869 n_exp=3 t=0.317s to=0 match=True/True ok
+11:44:51 [trace 249/357] BigCodeBench/Qwen/BigCodeBench/236 n_exp=3 t=1.319s to=0 match=True/True ok
+11:44:51 [trace 250/357] BigCodeBench/Llama/BigCodeBench/779 n_exp=2 t=0.116s to=0 match=False/True ok
+11:44:54 [trace 251/357] BigCodeBench/DeepSeek/BigCodeBench/451 n_exp=4 t=2.571s to=0 match=True/True ok
+11:44:54 [trace 252/357] BigCodeBench/Llama/BigCodeBench/549 n_exp=2 t=0.318s to=0 match=True/True ok
+11:44:55 [trace 253/357] BigCodeBench/DeepSeek/BigCodeBench/199 n_exp=2 t=0.317s to=0 match=True/True ok
+11:44:56 [trace 254/357] BigCodeBench/DeepSeek/BigCodeBench/1066 n_exp=2 t=0.918s to=0 match=True/True ok
+11:44:56 [trace 255/357] BigCodeBench/DeepSeek/BigCodeBench/739 n_exp=2 t=0.066s to=0 match=False/False ok
+11:44:58 [trace 256/357] LiveCodeBench/DeepSeek/LCB/abc342_e n_exp=8 t=1.873s to=0 match=True/True ok
+11:44:58 [trace 257/357] LiveCodeBench/Qwen/LCB/abc322_c n_exp=7 t=0.160s to=0 match=True/True ok
+11:44:58 [trace 258/357] LiveCodeBench/Llama/LCB/arc195_b n_exp=22 t=0.506s to=0 match=True/True ok
+11:44:59 [trace 259/357] LiveCodeBench/Llama/LCB/abc395_e n_exp=22 t=0.447s to=0 match=True/True ok
+11:45:00 [trace 260/357] LiveCodeBench/DeepSeek/LCB/abc340_d n_exp=8 t=1.166s to=0 match=True/True ok
+11:45:01 [trace 261/357] LiveCodeBench/DeepSeek/LCB/arc195_b n_exp=22 t=0.472s to=0 match=True/True ok
+11:45:01 [trace 262/357] LiveCodeBench/DeepSeek/LCB/arc190_a n_exp=22 t=0.469s to=0 match=True/True ok
+11:46:02 [trace 263/357] LiveCodeBench/Qwen/LCB/abc342_e n_exp=8 t=60.727s to=6 match=True/True ok
+11:46:02 [trace 264/357] LiveCodeBench/Qwen/LCB/abc360_e n_exp=12 t=0.220s to=0 match=True/True ok
+11:46:13 [trace 265/357] LiveCodeBench/Llama/LCB/abc382_g n_exp=1 t=10.013s to=1 match=True/True ok
+11:46:13 [trace 266/357] LiveCodeBench/Llama/LCB/abc398_d n_exp=22 t=0.480s to=0 match=True/True ok
+11:46:26 [trace 267/357] LiveCodeBench/DeepSeek/LCB/abc345_d n_exp=14 t=12.770s to=1 match=True/True ok
+11:46:27 [trace 268/357] LiveCodeBench/DeepSeek/LCB/abc390_f n_exp=22 t=0.488s to=0 match=True/True ok
+11:46:52 [trace 269/357] LiveCodeBench/Qwen/LCB/abc343_d n_exp=8 t=25.571s to=2 match=True/True ok
+11:46:52 [trace 270/357] LiveCodeBench/DeepSeek/LCB/abc321_b n_exp=8 t=0.190s to=0 match=True/True ok
+11:46:53 [trace 271/357] LiveCodeBench/Llama/LCB/abc322_c n_exp=7 t=0.144s to=0 match=True/True ok
+11:46:53 [trace 272/357] LiveCodeBench/Llama/LCB/abc321_b n_exp=8 t=0.147s to=0 match=True/True ok
+11:46:57 [trace 273/357] LiveCodeBench/Llama/LCB/abc303_e n_exp=8 t=3.544s to=0 match=True/True ok
+11:46:57 [trace 274/357] LiveCodeBench/Llama/LCB/abc333_e n_exp=8 t=0.330s to=0 match=True/True ok
+11:46:57 [trace 275/357] LiveCodeBench/Qwen/LCB/abc321_b n_exp=8 t=0.178s to=0 match=True/True ok
+11:47:36 [trace 276/357] LiveCodeBench/Qwen/LCB/abc323_e n_exp=8 t=38.737s to=1 match=True/True ok
+11:47:36 [trace 277/357] LiveCodeBench/Llama/LCB/abc320_a n_exp=4 t=0.101s to=0 match=True/True ok
+11:47:37 [trace 278/357] LiveCodeBench/DeepSeek/LCB/abc360_e n_exp=12 t=0.257s to=0 match=True/True ok
+11:47:38 [trace 279/357] LiveCodeBench/DeepSeek/LCB/abc398_d n_exp=22 t=1.337s to=0 match=True/True ok
+11:47:42 [trace 280/357] LiveCodeBench/Qwen/LCB/abc303_e n_exp=8 t=4.213s to=0 match=True/True ok
+11:47:43 [trace 281/357] LiveCodeBench/Llama/LCB/arc182_a n_exp=14 t=0.471s to=0 match=True/True ok
+11:47:43 [trace 282/357] LiveCodeBench/Llama/LCB/abc344_c n_exp=10 t=0.237s to=0 match=True/True ok
+11:47:44 [trace 283/357] LiveCodeBench/Llama/LCB/abc345_d n_exp=14 t=0.302s to=0 match=True/True ok
+11:48:44 [trace 284/357] LiveCodeBench/DeepSeek/LCB/abc323_e n_exp=8 t=60.111s to=6 match=True/True ok
+11:48:44 [trace 285/357] LiveCodeBench/DeepSeek/LCB/abc346_b n_exp=11 t=0.278s to=0 match=True/True ok
+11:48:46 [trace 286/357] LiveCodeBench/Qwen/LCB/abc329_f n_exp=7 t=1.934s to=0 match=True/True ok
+11:48:49 [trace 287/357] LiveCodeBench/Llama/LCB/abc323_e n_exp=8 t=2.521s to=0 match=True/True ok
+11:48:49 [trace 288/357] LiveCodeBench/Llama/LCB/abc335_a n_exp=8 t=0.134s to=0 match=True/True ok
+11:48:49 [trace 289/357] LiveCodeBench/Llama/LCB/arc190_a n_exp=22 t=0.430s to=0 match=True/True ok
+11:48:50 [trace 290/357] LiveCodeBench/Llama/LCB/abc340_c n_exp=6 t=0.136s to=0 match=True/True ok
+11:49:38 [trace 291/357] LiveCodeBench/Qwen/LCB/arc185_e n_exp=22 t=48.468s to=4 match=True/True ok
+11:49:42 [trace 292/357] LiveCodeBench/DeepSeek/LCB/abc303_e n_exp=8 t=3.516s to=0 match=True/True ok
+11:49:42 [trace 293/357] LiveCodeBench/DeepSeek/LCB/abc336_a n_exp=5 t=0.101s to=0 match=True/True ok
+11:49:42 [trace 294/357] LiveCodeBench/DeepSeek/LCB/abc333_e n_exp=8 t=0.318s to=0 match=True/True ok
+11:49:47 [trace 295/357] LiveCodeBench/DeepSeek/LCB/abc343_d n_exp=8 t=4.448s to=0 match=True/True ok
+11:50:29 [trace 296/357] LiveCodeBench/Qwen/LCB/abc338_d n_exp=8 t=41.710s to=4 match=True/True ok
+11:50:29 [trace 297/357] LiveCodeBench/Qwen/LCB/abc335_a n_exp=8 t=0.125s to=0 match=True/True ok
+11:50:29 [trace 298/357] LiveCodeBench/DeepSeek/LCB/abc320_a n_exp=4 t=0.105s to=0 match=True/True ok
+11:50:29 [trace 299/357] LiveCodeBench/DeepSeek/LCB/abc335_a n_exp=8 t=0.118s to=0 match=True/True ok
+11:50:30 [trace 300/357] LiveCodeBench/Llama/LCB/abc340_d n_exp=8 t=0.740s to=0 match=True/True ok
+11:50:30 [trace 301/357] LiveCodeBench/DeepSeek/LCB/1883_C n_exp=6 t=0.153s to=0 match=True/True ok
+11:50:31 [trace 302/357] LiveCodeBench/DeepSeek/LCB/abc335_d n_exp=6 t=0.155s to=0 match=True/True ok
+11:50:31 [trace 303/357] LiveCodeBench/DeepSeek/LCB/abc382_g n_exp=1 t=0.027s to=0 match=True/True ok
+11:50:31 [trace 304/357] LiveCodeBench/Llama/LCB/abc335_d n_exp=6 t=0.147s to=0 match=True/True ok
+11:50:33 [trace 305/357] LiveCodeBench/DeepSeek/LCB/abc338_d n_exp=8 t=2.197s to=0 match=True/True ok
+11:50:33 [trace 306/357] LiveCodeBench/Qwen/LCB/abc320_a n_exp=4 t=0.088s to=0 match=True/True ok
+11:51:04 [trace 307/357] LiveCodeBench/Llama/LCB/abc338_d n_exp=8 t=30.620s to=3 match=True/True ok
+11:51:05 [trace 308/357] LiveCodeBench/DeepSeek/LCB/abc395_e n_exp=22 t=0.528s to=0 match=True/True ok
+11:51:12 [trace 309/357] LiveCodeBench/DeepSeek/LCB/abc380_e n_exp=20 t=7.610s to=0 match=True/True ok
+11:51:13 [trace 310/357] LiveCodeBench/DeepSeek/LCB/arc189_b n_exp=21 t=0.889s to=0 match=True/True ok
+11:51:18 [trace 311/357] LiveCodeBench/DeepSeek/LCB/abc329_f n_exp=7 t=4.944s to=0 match=True/True ok
+11:51:19 [trace 312/357] LiveCodeBench/Qwen/LCB/abc356_b n_exp=11 t=0.257s to=0 match=True/True ok
+11:51:19 [trace 313/357] LiveCodeBench/DeepSeek/LCB/abc356_d n_exp=16 t=0.350s to=0 match=True/True ok
+11:51:19 [trace 314/357] LiveCodeBench/Llama/LCB/1883_C n_exp=6 t=0.111s to=0 match=True/True ok
+11:51:23 [trace 315/357] LiveCodeBench/Llama/LCB/abc329_f n_exp=7 t=3.231s to=0 match=True/True ok
+11:51:23 [trace 316/357] LiveCodeBench/Llama/LCB/arc185_e n_exp=22 t=0.491s to=0 match=True/True ok
+11:51:27 [trace 317/357] LiveCodeBench/DeepSeek/LCB/arc182_a n_exp=14 t=3.796s to=0 match=True/True ok
+11:51:27 [trace 318/357] LiveCodeBench/Qwen/LCB/abc340_c n_exp=6 t=0.124s to=0 match=True/True ok
+11:51:28 [trace 319/357] LiveCodeBench/Llama/LCB/abc360_e n_exp=12 t=0.241s to=0 match=True/True ok
+11:52:00 [trace 320/357] LiveCodeBench/Qwen/LCB/arc189_b n_exp=21 t=32.823s to=2 match=True/True ok
+11:52:11 [trace 321/357] LiveCodeBench/Qwen/LCB/abc390_f n_exp=22 t=10.585s to=1 match=True/True ok
+11:52:12 [trace 322/357] LiveCodeBench/DeepSeek/LCB/abc322_c n_exp=7 t=0.259s to=0 match=True/True ok
+11:52:12 [trace 323/357] LiveCodeBench/Qwen/LCB/abc346_b n_exp=11 t=0.217s to=0 match=True/True ok
+11:53:13 [trace 324/357] LiveCodeBench/Llama/LCB/abc342_e n_exp=8 t=60.762s to=6 match=True/True ok
+11:53:13 [trace 325/357] LiveCodeBench/DeepSeek/LCB/abc356_b n_exp=11 t=0.239s to=0 match=True/True ok
+11:55:03 [trace 326/357] LiveCodeBench/Qwen/LCB/abc356_d n_exp=16 t=110.226s to=11 match=True/True ok
+11:55:04 [trace 327/357] LiveCodeBench/Llama/LCB/arc189_b n_exp=21 t=0.690s to=0 match=True/True ok
+11:55:10 [trace 328/357] LiveCodeBench/Qwen/LCB/abc345_d n_exp=14 t=6.159s to=0 match=True/True ok
+11:56:00 [trace 329/357] LiveCodeBench/Llama/LCB/abc343_d n_exp=8 t=50.129s to=5 match=True/True ok
+11:56:01 [trace 330/357] LiveCodeBench/Qwen/LCB/arc190_a n_exp=22 t=0.427s to=0 match=True/True ok
+11:56:01 [trace 331/357] LiveCodeBench/DeepSeek/LCB/abc315_b n_exp=8 t=0.130s to=0 match=True/True ok
+11:56:01 [trace 332/357] LiveCodeBench/Llama/LCB/1899_B n_exp=6 t=0.117s to=0 match=True/True ok
+11:56:02 [trace 333/357] LiveCodeBench/DeepSeek/LCB/1899_B n_exp=6 t=0.126s to=0 match=True/True ok
+11:56:02 [trace 334/357] LiveCodeBench/Qwen/LCB/arc195_b n_exp=22 t=0.691s to=0 match=True/True ok
+11:56:28 [trace 335/357] LiveCodeBench/DeepSeek/LCB/abc344_c n_exp=10 t=25.597s to=0 match=True/True ok
+11:56:28 [trace 336/357] LiveCodeBench/Qwen/LCB/abc333_e n_exp=8 t=0.231s to=0 match=True/True ok
+11:56:29 [trace 337/357] LiveCodeBench/Llama/LCB/abc315_b n_exp=8 t=0.133s to=0 match=True/True ok
+11:56:29 [trace 338/357] LiveCodeBench/Qwen/LCB/abc315_b n_exp=8 t=0.132s to=0 match=True/True ok
+11:56:59 [trace 339/357] LiveCodeBench/DeepSeek/LCB/abc340_c n_exp=6 t=30.094s to=3 match=True/True ok
+11:56:59 [trace 340/357] LiveCodeBench/Llama/LCB/abc346_b n_exp=11 t=0.224s to=0 match=True/True ok
+11:57:00 [trace 341/357] LiveCodeBench/Qwen/LCB/abc398_d n_exp=22 t=0.909s to=0 match=True/True ok
+11:57:00 [trace 342/357] LiveCodeBench/Llama/LCB/abc336_a n_exp=5 t=0.091s to=0 match=True/True ok
+11:57:01 [trace 343/357] LiveCodeBench/Qwen/LCB/1899_B n_exp=6 t=0.176s to=0 match=True/True ok
+11:57:01 [trace 344/357] LiveCodeBench/Qwen/LCB/abc395_e n_exp=22 t=0.403s to=0 match=True/True ok
+11:57:02 [trace 345/357] LiveCodeBench/Qwen/LCB/abc340_d n_exp=8 t=0.647s to=0 match=True/True ok
+11:58:52 [trace 346/357] LiveCodeBench/Llama/LCB/abc356_d n_exp=16 t=110.229s to=11 match=True/True ok
+11:58:52 [trace 347/357] LiveCodeBench/Qwen/LCB/1883_C n_exp=6 t=0.113s to=0 match=True/True ok
+11:59:03 [trace 348/357] LiveCodeBench/Qwen/LCB/abc380_e n_exp=20 t=10.693s to=0 match=True/True ok
+12:00:44 [trace 349/357] LiveCodeBench/Qwen/LCB/arc182_a n_exp=14 t=100.783s to=10 match=True/True ok
+12:00:44 [trace 350/357] LiveCodeBench/Qwen/LCB/abc382_g n_exp=1 t=0.021s to=0 match=True/True ok
+12:02:04 [trace 351/357] LiveCodeBench/Qwen/LCB/abc344_c n_exp=10 t=80.157s to=8 match=True/True ok
+12:03:45 [trace 352/357] LiveCodeBench/Llama/LCB/abc380_e n_exp=20 t=101.060s to=9 match=True/True ok
+12:03:58 [trace 353/357] LiveCodeBench/Llama/LCB/abc390_f n_exp=22 t=12.854s to=1 match=True/True ok
+12:03:59 [trace 354/357] LiveCodeBench/Llama/LCB/abc356_b n_exp=11 t=0.282s to=0 match=True/True ok
+12:04:02 [trace 355/357] LiveCodeBench/DeepSeek/LCB/arc185_e n_exp=22 t=3.098s to=0 match=True/True ok
+12:04:02 [trace 356/357] LiveCodeBench/Qwen/LCB/abc336_a n_exp=5 t=0.095s to=0 match=True/True ok
+12:04:42 [trace 357/357] LiveCodeBench/Qwen/LCB/abc335_d n_exp=6 t=40.092s to=4 match=True/True ok
+12:04:42 trace match vs cached rich parquets:
+                 n  same_tests  match_text  match_full  match_norm  errors
+benchmark                                                                 
+BigCodeBench   102         1.0    0.764706    0.754902    0.941176       0
+HumanEvalPlus   51         1.0    1.000000    1.000000    1.000000       0
+LiveCodeBench  102         1.0    1.000000    0.970588    1.000000       0
+MBPP           102         1.0    1.000000    1.000000    1.000000       0
+12:04:47 model loaded in 3.4s (ckpt val tau 0.415438, verified=True) on cuda
+12:04:53   batch 0: n=32 tok=0.019s fwd=0.217s
+12:04:54   batch 1: n=32 tok=0.019s fwd=0.219s
+12:04:54   batch 2: n=32 tok=0.021s fwd=0.218s
+12:04:54   batch 3: n=32 tok=0.020s fwd=0.222s
+12:04:54   batch 4: n=32 tok=0.023s fwd=0.221s
+12:04:55   batch 5: n=32 tok=0.025s fwd=0.221s
+12:04:55   batch 6: n=32 tok=0.020s fwd=0.221s
+12:04:55   batch 7: n=32 tok=0.023s fwd=0.224s
+12:04:55   batch 8: n=32 tok=0.024s fwd=0.226s
+12:04:56   batch 9: n=32 tok=0.029s fwd=0.223s
+12:04:56   batch 10: n=32 tok=0.023s fwd=0.222s
+12:04:56   batch 11: n=5 tok=0.009s fwd=0.048s
+12:04:56 summary (seconds):
+    benchmark      level        metric   n    mean  median      p90   ci_lo   ci_hi
+HumanEvalPlus   solution       t_trace  51  0.0245  0.0220   0.0369  0.0216  0.0276
+HumanEvalPlus   solution         t_tok  51  0.0017  0.0017   0.0019  0.0017  0.0018
+HumanEvalPlus   solution     t_fwd_bs1  51  0.0127  0.0126   0.0129  0.0126  0.0128
+HumanEvalPlus   solution     t_e2e_bs1  51  0.0389  0.0366   0.0513  0.0361  0.0421
+HumanEvalPlus   solution t_fwd_batched  51  0.0068  0.0068   0.0068  0.0068  0.0068
+HumanEvalPlus   solution t_e2e_batched  51  0.0318  0.0295   0.0443  0.0292  0.0351
+HumanEvalPlus problem_x3       t_trace  17  0.0734  0.0654   0.1131  0.0627  0.0852
+HumanEvalPlus problem_x3         t_tok  17  0.0052  0.0052   0.0057  0.0050  0.0055
+HumanEvalPlus problem_x3     t_fwd_bs1  17  0.0380  0.0377   0.0391  0.0377  0.0385
+HumanEvalPlus problem_x3     t_e2e_bs1  17  0.1166  0.1098   0.1563  0.1055  0.1291
+HumanEvalPlus problem_x3 t_fwd_batched  17  0.0204  0.0204   0.0205  0.0204  0.0205
+HumanEvalPlus problem_x3 t_e2e_batched  17  0.0955  0.0875   0.1352  0.0848  0.1080
+         MBPP   solution       t_trace 102  0.0223  0.0186   0.0315  0.0196  0.0256
+         MBPP   solution         t_tok 102  0.0015  0.0015   0.0016  0.0015  0.0015
+         MBPP   solution     t_fwd_bs1 102  0.0125  0.0125   0.0128  0.0125  0.0126
+         MBPP   solution     t_e2e_bs1 102  0.0364  0.0327   0.0454  0.0336  0.0396
+         MBPP   solution t_fwd_batched 102  0.0069  0.0069   0.0069  0.0069  0.0069
+         MBPP   solution t_e2e_batched 102  0.0299  0.0261   0.0391  0.0273  0.0332
+         MBPP problem_x3       t_trace  34  0.0670  0.0568   0.1089  0.0551  0.0809
+         MBPP problem_x3         t_tok  34  0.0045  0.0045   0.0048  0.0044  0.0046
+         MBPP problem_x3     t_fwd_bs1  34  0.0376  0.0374   0.0380  0.0375  0.0377
+         MBPP problem_x3     t_e2e_bs1  34  0.1091  0.0987   0.1512  0.0975  0.1234
+         MBPP problem_x3 t_fwd_batched  34  0.0206  0.0206   0.0208  0.0206  0.0207
+         MBPP problem_x3 t_e2e_batched  34  0.0896  0.0793   0.1315  0.0778  0.1029
+ BigCodeBench   solution       t_trace 102  0.6044  0.2423   1.3640  0.4762  0.7494
+ BigCodeBench   solution         t_tok 102  0.0019  0.0018   0.0023  0.0018  0.0020
+ BigCodeBench   solution     t_fwd_bs1 102  0.0127  0.0125   0.0129  0.0125  0.0129
+ BigCodeBench   solution     t_e2e_bs1 102  0.6190  0.2570   1.3785  0.4893  0.7605
+ BigCodeBench   solution t_fwd_batched 102  0.0069  0.0069   0.0070  0.0069  0.0069
+ BigCodeBench   solution t_e2e_batched 102  0.6121  0.2500   1.3716  0.4848  0.7560
+ BigCodeBench problem_x3       t_trace  34  1.8132  0.8009   4.0834  1.1767  2.5530
+ BigCodeBench problem_x3         t_tok  34  0.0056  0.0054   0.0069  0.0053  0.0060
+ BigCodeBench problem_x3     t_fwd_bs1  34  0.0380  0.0378   0.0387  0.0376  0.0386
+ BigCodeBench problem_x3     t_e2e_bs1  34  1.8569  0.8443   4.1268  1.1954  2.6307
+ BigCodeBench problem_x3 t_fwd_batched  34  0.0208  0.0208   0.0209  0.0208  0.0208
+ BigCodeBench problem_x3 t_e2e_batched  34  1.8362  0.8239   4.1064  1.2067  2.5836
+LiveCodeBench   solution       t_trace 102 11.5529  0.4714  41.5478  7.1637 16.7737
+LiveCodeBench   solution         t_tok 102  0.0025  0.0024   0.0030  0.0024  0.0026
+LiveCodeBench   solution     t_fwd_bs1 102  0.0122  0.0120   0.0125  0.0121  0.0123
+LiveCodeBench   solution     t_e2e_bs1 102 11.5676  0.4862  41.5629  7.1066 16.9384
+LiveCodeBench   solution t_fwd_batched 102  0.0071  0.0070   0.0071  0.0070  0.0072
+LiveCodeBench   solution t_e2e_batched 102 11.5609  0.4792  41.5560  7.0207 16.8570
+LiveCodeBench problem_x3       t_trace  34 34.6587  6.3934 105.7084 19.4512 52.4661
+LiveCodeBench problem_x3         t_tok  34  0.0074  0.0074   0.0087  0.0070  0.0080
+LiveCodeBench problem_x3     t_fwd_bs1  34  0.0365  0.0361   0.0373  0.0363  0.0368
+LiveCodeBench problem_x3     t_e2e_bs1  34 34.7027  6.4370 105.7517 18.1772 53.6626
+LiveCodeBench problem_x3 t_fwd_batched  34  0.0214  0.0210   0.0235  0.0211  0.0217
+LiveCodeBench problem_x3 t_e2e_batched  34 34.6826  6.4167 105.7316 19.6213 53.5197
+          ALL   solution       t_trace 357  3.4834  0.0952   2.5410  2.1609  4.9651
+          ALL   solution         t_tok 357  0.0019  0.0017   0.0026  0.0019  0.0020
+          ALL   solution     t_fwd_bs1 357  0.0125  0.0125   0.0129  0.0124  0.0126
+          ALL   solution     t_e2e_bs1 357  3.4978  0.1096   2.5554  2.1796  5.0688
+          ALL   solution t_fwd_batched 357  0.0070  0.0069   0.0071  0.0069  0.0070
+          ALL   solution t_e2e_batched 357  3.4911  0.1067   2.5488  2.0551  5.0088
+          ALL problem_x3       t_trace 119 10.4502  0.2938  25.2120  5.5030 16.6739
+          ALL problem_x3         t_tok 119  0.0058  0.0052   0.0078  0.0055  0.0060
+          ALL problem_x3     t_fwd_bs1 119  0.0375  0.0374   0.0387  0.0373  0.0377
+          ALL problem_x3     t_e2e_bs1 119 10.4934  0.3364  25.2551  5.6359 16.1956
+          ALL problem_x3 t_fwd_batched 119  0.0209  0.0208   0.0211  0.0208  0.0210
+          ALL problem_x3 t_e2e_batched 119 10.4732  0.3174  25.2382  5.3630 16.6900
